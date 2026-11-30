@@ -375,6 +375,18 @@
       "description": "HTTP client/server library for GNOME"
     },
     {
+      "name": "Liquidsoap",
+      "description": "Audio and video streaming language, commonly used for internet radio playout",
+      "pattern": "^Liquidsoap/[0-9]",
+      "examples": [
+        "Liquidsoap/2.4.6 (Unix; OCaml 4.14.2)"
+      ],
+      "urls": [
+        "https://www.liquidsoap.info/"
+      ],
+      "category": "bot"
+    },
+    {
       "name": "lua-resty-http",
       "description": "Lua HTTP client cosocket driver for OpenResty / ngx_lua.",
       "pattern": "^lua-resty-http/\\d",
