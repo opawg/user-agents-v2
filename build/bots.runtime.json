@@ -89,6 +89,10 @@
       "pattern": "^atheerfm/"
     },
     {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "pattern": "^Atlas Podcast Indexer/"
+    },
+    {
       "name": "atlas-transcribe",
       "pattern": "^atlas-transcribe/"
     },
@@ -163,6 +167,10 @@
     {
       "name": "BNE Crawler",
       "pattern": "bne\\.es_bot; https://www\\.bne\\.es"
+    },
+    {
+      "name": "Boilpoints Pointcast",
+      "pattern": "^Pointcast/"
     },
     {
       "name": "Buck Media Monitoring",
@@ -305,6 +313,10 @@
       "pattern": "^Digg "
     },
     {
+      "name": "DistillPod",
+      "pattern": "^DistillPod/"
+    },
+    {
       "name": "dorada",
       "pattern": "support@dorada\\.co\\.uk"
     },
@@ -327,6 +339,14 @@
     {
       "name": "DutchPodcastScraper",
       "pattern": "^DutchPodcastScraper/"
+    },
+    {
+      "name": "DYORfunds",
+      "pattern": "^DYORfunds/"
+    },
+    {
+      "name": "Écrisode",
+      "pattern": "^Ecrisode/"
     },
     {
       "name": "F-Secure Riddler",
@@ -429,6 +449,10 @@
       "pattern": "Archive-It;|web\\.archive\\.org"
     },
     {
+      "name": "InvisibleNetwork PodcastCheck",
+      "pattern": "InvisibleNetwork-PodcastCheck/"
+    },
+    {
       "name": "iono.fm feed importer",
       "pattern": "^iono/feed_importer"
     },
@@ -471,6 +495,10 @@
     {
       "name": "libwww-perl",
       "pattern": "^libwww-perl| libwww-perl"
+    },
+    {
+      "name": "Lightpanda",
+      "pattern": "^Lightpanda/"
     },
     {
       "name": "LinkPreview",
@@ -869,6 +897,10 @@
       "pattern": "^pod-rank-downloader/"
     },
     {
+      "name": "PodRecast",
+      "pattern": "^PodRecast/"
+    },
+    {
       "name": "Podroll Analyzer",
       "pattern": "^pdrl\\.fm "
     },
@@ -915,6 +947,10 @@
     {
       "name": "PodwatchPro",
       "pattern": "Podwatch-Pro Crawler"
+    },
+    {
+      "name": "Podzone",
+      "pattern": "^Podzone/"
     },
     {
       "name": "private-podcast-puller",
@@ -1013,6 +1049,10 @@
       "pattern": "^SearchAtlas.*Crawler"
     },
     {
+      "name": "Sedgem",
+      "pattern": "^Sedgem/"
+    },
+    {
       "name": "SEMrushBot",
       "pattern": "SemrushBot/|^SEMrushBot$"
     },
@@ -1039,6 +1079,10 @@
     {
       "name": "Snapchat Bot",
       "pattern": "://developers\\.snap\\.com/robots"
+    },
+    {
+      "name": "Soundcast",
+      "pattern": "^Soundcast/"
     },
     {
       "name": "SoundMadeSeen",
@@ -1073,6 +1117,10 @@
       "pattern": "^spotify-rss-whisper-pipeline/"
     },
     {
+      "name": "SputnikTranscribe",
+      "pattern": "SputnikTranscribe/"
+    },
+    {
       "name": "Stitcher Bot",
       "pattern": "^StitcherBot"
     },
@@ -1083,6 +1131,10 @@
     {
       "name": "SummarizeCasts",
       "pattern": "SummarizeCasts-Worker/"
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "pattern": "^SUN/[0-9]"
     },
     {
       "name": "SupportingCast",
@@ -1107,6 +1159,10 @@
     {
       "name": "Tiny Tiny RSS",
       "pattern": "^Tiny Tiny RSS/"
+    },
+    {
+      "name": "TrackPodcasts",
+      "pattern": "TrackPodcasts/"
     },
     {
       "name": "TranscribeServer",
@@ -1151,6 +1207,10 @@
     {
       "name": "UniversalFeedParser",
       "pattern": "^UniversalFeedParser/"
+    },
+    {
+      "name": "Uoink",
+      "pattern": "^Uoink/"
     },
     {
       "name": "UptimeRobot",

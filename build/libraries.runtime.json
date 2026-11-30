@@ -162,6 +162,11 @@
       "pattern": "^libsoup/"
     },
     {
+      "name": "Liquidsoap",
+      "pattern": "^Liquidsoap/[0-9]",
+      "category": "bot"
+    },
+    {
       "name": "lua-resty-http",
       "pattern": "^lua-resty-http/\\d",
       "category": "bot"

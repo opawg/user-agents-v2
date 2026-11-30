@@ -561,6 +561,10 @@
       "pattern": "^Club/"
     },
     {
+      "name": "CoGS (Apple II card)",
+      "pattern": "^CoGS/"
+    },
+    {
       "name": "Commotion",
       "pattern": "^Commotion/"
     },
@@ -791,6 +795,10 @@
     {
       "name": "EQu",
       "pattern": "^EQu/"
+    },
+    {
+      "name": "Escapepod",
+      "pattern": "^Escapepod/"
     },
     {
       "name": "EvanApp",
@@ -1403,6 +1411,10 @@
     {
       "name": "MegaSeg",
       "pattern": "^MegaSeg/\\d"
+    },
+    {
+      "name": "Melo",
+      "pattern": "^Melo/"
     },
     {
       "name": "Menucast",

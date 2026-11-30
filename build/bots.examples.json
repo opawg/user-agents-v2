@@ -126,6 +126,12 @@
       ]
     },
     {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "examples": [
+        "Atlas Podcast Indexer/1.0 (+https://atlas.podcastdiscovery.com)"
+      ]
+    },
+    {
       "name": "atlas-transcribe",
       "examples": [
         "atlas-transcribe/1.0"
@@ -232,6 +238,12 @@
       "name": "BNE Crawler",
       "examples": [
         "Mozilla/5.0 (compatible; bne.es_bot; https://www.bne.es/es/colecciones/archivo-web-espanola/aviso-webmasters) Firefox/129.0.1"
+      ]
+    },
+    {
+      "name": "Boilpoints Pointcast",
+      "examples": [
+        "Pointcast/1.0 (+https://boilpoints.com)"
       ]
     },
     {
@@ -425,6 +437,12 @@
       ]
     },
     {
+      "name": "DistillPod",
+      "examples": [
+        "DistillPod/1.0 (+https://distillpod.app/about)"
+      ]
+    },
+    {
       "name": "DotBot",
       "examples": [
         "Mozilla/5.0 (compatible; DotBot/1.1; http://www.opensiteexplorer.org/dotbot, help@moz.com)",
@@ -453,6 +471,18 @@
       "name": "DutchPodcastScraper",
       "examples": [
         "DutchPodcastScraper/1.0 (research; episode audio collection)"
+      ]
+    },
+    {
+      "name": "DYORfunds",
+      "examples": [
+        "DYORfunds/1.0 (+https://dyorfunds.com; podcast insight processor)"
+      ]
+    },
+    {
+      "name": "Écrisode",
+      "examples": [
+        "Ecrisode/1.0 (+https://ecrisode.com)"
       ]
     },
     {
@@ -612,6 +642,12 @@
       ]
     },
     {
+      "name": "InvisibleNetwork PodcastCheck",
+      "examples": [
+        "Mozilla/5.0 (compatible; InvisibleNetwork-PodcastCheck/1.0; +https://invisiblenetwork.ai/about#podcasts)"
+      ]
+    },
+    {
       "name": "iono.fm feed importer",
       "examples": [
         "iono/feed_importer"
@@ -671,6 +707,12 @@
       "name": "libwww-perl",
       "examples": [
         "LWP::Simple/6.34 libwww-perl/6.34"
+      ]
+    },
+    {
+      "name": "Lightpanda",
+      "examples": [
+        "Lightpanda/1.0"
       ]
     },
     {
@@ -1249,6 +1291,12 @@
       ]
     },
     {
+      "name": "PodRecast",
+      "examples": [
+        "PodRecast/1.0 (+https://podrecast.wearesongbird.com)"
+      ]
+    },
+    {
       "name": "Podroll Analyzer",
       "examples": [
         "pdrl.fm Analyzer / 1.0.0"
@@ -1317,6 +1365,12 @@
       "name": "PodwatchPro",
       "examples": [
         "Podwatch-Pro Crawler"
+      ]
+    },
+    {
+      "name": "Podzone",
+      "examples": [
+        "Podzone/1.0 (+https://podzone.fm; podcast indexing)"
       ]
     },
     {
@@ -1454,6 +1508,12 @@
       ]
     },
     {
+      "name": "Sedgem",
+      "examples": [
+        "Sedgem/1.0 (+https://sedgem.com; local transcription worker)"
+      ]
+    },
+    {
       "name": "SEMrushBot",
       "examples": [
         "Mozilla/5.0 (compatible; SemrushBot/6~bl; http://www.semrush.com/bot.html)",
@@ -1495,6 +1555,12 @@
       "name": "Snapchat Bot",
       "examples": [
         "Snap URL Preview Service; bot; snapchat; https://developers.snap.com/robots"
+      ]
+    },
+    {
+      "name": "Soundcast",
+      "examples": [
+        "Soundcast/1.0 (+https://soundcast.cc)"
       ]
     },
     {
@@ -1541,6 +1607,12 @@
       ]
     },
     {
+      "name": "SputnikTranscribe",
+      "examples": [
+        "Mozilla/5.0 (compatible; SputnikTranscribe/1.0; +https://sputnikintelligence.com)"
+      ]
+    },
+    {
       "name": "Substack Content Fetcher",
       "examples": [
         "SubstackContentFetch/1.0 (https://substack.com/)"
@@ -1550,6 +1622,12 @@
       "name": "SummarizeCasts",
       "examples": [
         "Mozilla/5.0 (compatible; SummarizeCasts-Worker/1.0)"
+      ]
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "examples": [
+        "SUN/1.0 (podcast player; +https://sunapp.ai)"
       ]
     },
     {
@@ -1588,6 +1666,12 @@
       "name": "Tiny Tiny RSS",
       "examples": [
         "Tiny Tiny RSS/22.12-c30b24d09 (Unsupported) (https://tt-rss.org/)"
+      ]
+    },
+    {
+      "name": "TrackPodcasts",
+      "examples": [
+        "Mozilla/5.0 (compatible; TrackPodcasts/1.0; +https://trackpodcasts.com)"
       ]
     },
     {
@@ -1636,6 +1720,12 @@
       "name": "UniversalFeedParser",
       "examples": [
         "UniversalFeedParser/3.3 +http://feedparser.org/"
+      ]
+    },
+    {
+      "name": "Uoink",
+      "examples": [
+        "Uoink/3.1 (+https://uoink.video)"
       ]
     },
     {

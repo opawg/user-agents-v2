@@ -914,6 +914,12 @@
       ]
     },
     {
+      "name": "CoGS (Apple II card)",
+      "examples": [
+        "CoGS/1.34 relay (a2cogs.com)"
+      ]
+    },
+    {
       "name": "Commotion",
       "examples": [
         "Commotion/3.0.79 CFNetwork/609 Darwin/13.0.0"
@@ -1278,6 +1284,12 @@
       "name": "EQu",
       "examples": [
         "EQu/14101 CFNetwork/711.1.12 Darwin/14.0.0"
+      ]
+    },
+    {
+      "name": "Escapepod",
+      "examples": [
+        "Escapepod/1.6.8"
       ]
     },
     {
@@ -2271,6 +2283,12 @@
       "name": "MegaSeg",
       "examples": [
         "MegaSeg/6.3.2b11"
+      ]
+    },
+    {
+      "name": "Melo",
+      "examples": [
+        "Melo/1.0 (+https://themelo.in)"
       ]
     },
     {
