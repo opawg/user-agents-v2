@@ -120,6 +120,14 @@
       ]
     },
     {
+      "name": "ART19 Transcoder",
+      "examples": [
+        "ART19-Transcoder-Zwei/2.0.610 (+https://art19.com) Node.js/22.23.1",
+        "ART19-Transcoder-Zwei/2.1.675 (+https://art19.com) Node.js/24.18.0",
+        "ART19-Transcoder-Zwei/2.1.708 (+https://art19.com) Node.js/24.21.0"
+      ]
+    },
+    {
       "name": "atheerfm",
       "examples": [
         "atheerfm/1 CFNetwork/758.3.15 Darwin/15.3.0"

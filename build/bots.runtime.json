@@ -85,6 +85,10 @@
       "pattern": "archive\\.org_bot"
     },
     {
+      "name": "ART19 Transcoder",
+      "pattern": "^ART19-Transcoder-"
+    },
+    {
       "name": "atheerfm",
       "pattern": "^atheerfm/"
     },
