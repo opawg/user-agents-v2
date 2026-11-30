@@ -209,6 +209,16 @@
       ]
     },
     {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "pattern": "^Atlas Podcast Indexer/",
+      "examples": [
+        "Atlas Podcast Indexer/1.0 (+https://atlas.podcastdiscovery.com)"
+      ],
+      "urls": [
+        "https://atlas.podcastdiscovery.com"
+      ]
+    },
+    {
       "name": "atlas-transcribe",
       "pattern": "^atlas-transcribe/",
       "examples": [
@@ -356,6 +366,16 @@
       "pattern": "bne\\.es_bot; https://www\\.bne\\.es",
       "examples": [
         "Mozilla/5.0 (compatible; bne.es_bot; https://www.bne.es/es/colecciones/archivo-web-espanola/aviso-webmasters) Firefox/129.0.1"
+      ]
+    },
+    {
+      "name": "Boilpoints Pointcast",
+      "pattern": "^Pointcast/",
+      "examples": [
+        "Pointcast/1.0 (+https://boilpoints.com)"
+      ],
+      "urls": [
+        "https://boilpoints.com"
       ]
     },
     {
@@ -645,6 +665,16 @@
       ]
     },
     {
+      "name": "DistillPod",
+      "pattern": "^DistillPod/",
+      "examples": [
+        "DistillPod/1.0 (+https://distillpod.app/about)"
+      ],
+      "urls": [
+        "https://distillpod.app/about"
+      ]
+    },
+    {
       "name": "dorada",
       "pattern": "support@dorada\\.co\\.uk"
     },
@@ -687,6 +717,26 @@
       "pattern": "^DutchPodcastScraper/",
       "examples": [
         "DutchPodcastScraper/1.0 (research; episode audio collection)"
+      ]
+    },
+    {
+      "name": "DYORfunds",
+      "pattern": "^DYORfunds/",
+      "examples": [
+        "DYORfunds/1.0 (+https://dyorfunds.com; podcast insight processor)"
+      ],
+      "urls": [
+        "https://dyorfunds.com"
+      ]
+    },
+    {
+      "name": "Écrisode",
+      "pattern": "^Ecrisode/",
+      "examples": [
+        "Ecrisode/1.0 (+https://ecrisode.com)"
+      ],
+      "urls": [
+        "https://ecrisode.com"
       ]
     },
     {
@@ -923,6 +973,16 @@
       ]
     },
     {
+      "name": "InvisibleNetwork PodcastCheck",
+      "pattern": "InvisibleNetwork-PodcastCheck/",
+      "examples": [
+        "Mozilla/5.0 (compatible; InvisibleNetwork-PodcastCheck/1.0; +https://invisiblenetwork.ai/about#podcasts)"
+      ],
+      "urls": [
+        "https://invisiblenetwork.ai/about"
+      ]
+    },
+    {
       "name": "iono.fm feed importer",
       "pattern": "^iono/feed_importer",
       "examples": [
@@ -1015,6 +1075,16 @@
       "pattern": "^libwww-perl| libwww-perl",
       "examples": [
         "LWP::Simple/6.34 libwww-perl/6.34"
+      ]
+    },
+    {
+      "name": "Lightpanda",
+      "pattern": "^Lightpanda/",
+      "examples": [
+        "Lightpanda/1.0"
+      ],
+      "urls": [
+        "https://lightpanda.io/"
       ]
     },
     {
@@ -1888,6 +1958,16 @@
       ]
     },
     {
+      "name": "PodRecast",
+      "pattern": "^PodRecast/",
+      "examples": [
+        "PodRecast/1.0 (+https://podrecast.wearesongbird.com)"
+      ],
+      "urls": [
+        "https://podrecast.wearesongbird.com"
+      ]
+    },
+    {
       "name": "Podroll Analyzer",
       "pattern": "^pdrl\\.fm ",
       "examples": [
@@ -1991,6 +2071,16 @@
       "description": "PodwatchPro is a podcast analytics software. This user agent is for crawling podcast data.",
       "urls": [
         "https://www.agma-mmc.de/media-analyse/ma-podcast"
+      ]
+    },
+    {
+      "name": "Podzone",
+      "pattern": "^Podzone/",
+      "examples": [
+        "Podzone/1.0 (+https://podzone.fm; podcast indexing)"
+      ],
+      "urls": [
+        "https://podzone.fm"
       ]
     },
     {
@@ -2186,6 +2276,16 @@
       ]
     },
     {
+      "name": "Sedgem",
+      "pattern": "^Sedgem/",
+      "examples": [
+        "Sedgem/1.0 (+https://sedgem.com; local transcription worker)"
+      ],
+      "urls": [
+        "https://sedgem.com"
+      ]
+    },
+    {
       "name": "SEMrushBot",
       "pattern": "SemrushBot/|^SEMrushBot$",
       "examples": [
@@ -2240,6 +2340,16 @@
       "pattern": "://developers\\.snap\\.com/robots",
       "examples": [
         "Snap URL Preview Service; bot; snapchat; https://developers.snap.com/robots"
+      ]
+    },
+    {
+      "name": "Soundcast",
+      "pattern": "^Soundcast/",
+      "examples": [
+        "Soundcast/1.0 (+https://soundcast.cc)"
+      ],
+      "urls": [
+        "https://soundcast.cc"
       ]
     },
     {
@@ -2312,6 +2422,16 @@
       ]
     },
     {
+      "name": "SputnikTranscribe",
+      "pattern": "SputnikTranscribe/",
+      "examples": [
+        "Mozilla/5.0 (compatible; SputnikTranscribe/1.0; +https://sputnikintelligence.com)"
+      ],
+      "urls": [
+        "https://sputnikintelligence.com"
+      ]
+    },
+    {
       "name": "Stitcher Bot",
       "pattern": "^StitcherBot"
     },
@@ -2327,6 +2447,16 @@
       "pattern": "SummarizeCasts-Worker/",
       "examples": [
         "Mozilla/5.0 (compatible; SummarizeCasts-Worker/1.0)"
+      ]
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "pattern": "^SUN/[0-9]",
+      "examples": [
+        "SUN/1.0 (podcast player; +https://sunapp.ai)"
+      ],
+      "urls": [
+        "https://sunapp.ai"
       ]
     },
     {
@@ -2384,6 +2514,16 @@
         "https://tt-rss.org/"
       ],
       "comments": "Found autodownloading hundreds of episodes from an entire feed in rapid succession"
+    },
+    {
+      "name": "TrackPodcasts",
+      "pattern": "TrackPodcasts/",
+      "examples": [
+        "Mozilla/5.0 (compatible; TrackPodcasts/1.0; +https://trackpodcasts.com)"
+      ],
+      "urls": [
+        "https://trackpodcasts.com"
+      ]
     },
     {
       "name": "TranscribeServer",
@@ -2457,6 +2597,16 @@
       "pattern": "^UniversalFeedParser/",
       "examples": [
         "UniversalFeedParser/3.3 +http://feedparser.org/"
+      ]
+    },
+    {
+      "name": "Uoink",
+      "pattern": "^Uoink/",
+      "examples": [
+        "Uoink/3.1 (+https://uoink.video)"
+      ],
+      "urls": [
+        "https://uoink.video"
       ]
     },
     {
