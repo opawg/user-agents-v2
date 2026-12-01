@@ -2122,6 +2122,13 @@
       ]
     },
     {
+      "name": "Lattercast",
+      "examples": [
+        "Lattercast/44 CFNetwork/3826.500.62 Darwin/25.0.0",
+        "Lattercast%20Watch%20App/44 CFNetwork/3826.500.62 Darwin/25.0.0"
+      ]
+    },
+    {
       "name": "Laughable",
       "examples": [
         "Laughable/2.1.6.1 CFNetwork/808.1.4 Darwin/16.1.0"

@@ -1301,6 +1301,10 @@
       "pattern": "^labs/"
     },
     {
+      "name": "Lattercast",
+      "pattern": "^Lattercast(/|%20Watch%20App/)\\d"
+    },
+    {
       "name": "Laughable",
       "pattern": "^Laughable.+iOS|^Laughable/"
     },
