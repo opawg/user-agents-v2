@@ -758,9 +758,10 @@
     },
     {
       "name": "Facebook Bot",
-      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|^\"?meta-externalagent/\\d|meta-webindexer/\\d",
+      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|meta-external(agent|fetcher)/\\d|meta-webindexer/\\d",
       "urls": [
-        "https://www.facebook.com/externalhit_uatext.php"
+        "https://www.facebook.com/externalhit_uatext.php",
+        "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers"
       ],
       "comments": "The podcastbot UA appears to be part of Facebook Podcasts onboarding",
       "examples": [
@@ -773,7 +774,9 @@
         "acebookexternalhit/1.0 (+http://www.facebook.com/externalhit_uatext.php)",
         "meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)",
         "\"meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)\"",
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))"
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)"
       ]
     },
     {
