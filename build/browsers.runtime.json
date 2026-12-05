@@ -10,7 +10,7 @@
     },
     {
       "name": "Edge",
-      "pattern": "(Xbox.+Edg?/|Android.+EdgA/|iPhone.+EdgiOS/|Macintosh.+MacEdgeClient/|Windows Phone.+Edge?/|Windows.+Edge?/|X11.+Edge?/)"
+      "pattern": "Xbox.+Edg?/|Android.+EdgA/|iPhone.+EdgiOS/|Macintosh.+MacEdgeClient/|Windows Phone.+Edge?/|Windows.+Edge?/|X11.+Edge?/|\\(Macintosh;.+ Edg/\\d"
     },
     {
       "name": "Chrome",
