@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "name": "1PodcastApp",
+      "examples": [
+        "1PodcastApp/0.1.480 (iPhone; iOS 26.1)",
+        "1PodcastApp/0.1.480 (iPad; iOS 26.1)"
+      ]
+    },
+    {
       "name": "Abandon",
       "examples": [
         "Abandon/1.15.28.58.6 CFNetwork/711.3.18 Darwin/14.0.0"

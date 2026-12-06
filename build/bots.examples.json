@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "name": "1PodcastAppFetcher",
+      "examples": [
+        "1PodcastAppFetcher/1.0 (+https://1podcastapp.com/fetcher)",
+        "1PodcastApp/1.0 (server; +https://1podcastapp.com/fetcher)"
+      ]
+    },
+    {
       "name": "7Siters Crawler",
       "examples": [
         "7Siters/1.1 (+https://7ooo.ru/siters/)"

@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "name": "1PodcastApp",
+      "pattern": "^1PodcastApp/\\d"
+    },
+    {
       "name": "Abandon",
       "pattern": "Abandon/"
     },

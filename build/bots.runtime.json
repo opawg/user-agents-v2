@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "name": "1PodcastAppFetcher",
+      "pattern": "^1PodcastApp(Fetcher/|/[\\d.]+ \\(server;)"
+    },
+    {
       "name": "7Siters Crawler",
       "pattern": "^7Siters"
     },
