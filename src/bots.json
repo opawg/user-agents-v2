@@ -2467,6 +2467,7 @@
       ],
       "examples": [
         "StaticRadioBot/1.0 (+https://staticradio.app; audio analysis, not a listener)"
+      ]
     },
     {
       "name": "SputnikTranscribe",
