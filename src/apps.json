@@ -1173,6 +1173,18 @@
       ]
     },
     {
+      "name": "Chillo",
+      "pattern": "^Chillo/\\d",
+      "description": "Chillo, a connected radio set for the home that plays live radio and podcasts",
+      "comments": "The device itself, playing in the listener's home from the enclosure URL published in the feed. There is no mobile app. The device's server is listed in bots.json as ChilloFetcher.",
+      "examples": [
+        "Chillo/1.0 (+https://chilloradio.com)"
+      ],
+      "urls": [
+        "https://chilloradio.com"
+      ]
+    },
+    {
       "name": "chorus",
       "pattern": "^chorus/",
       "examples": [
