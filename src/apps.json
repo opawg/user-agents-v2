@@ -4930,6 +4930,17 @@
       ]
     },
     {
+      "name": "Tripod",
+      "pattern": "^Tripod/",
+      "urls": [
+        "https://tripod.benricemccarthy.com/"
+      ],
+      "examples": [
+        "Tripod/2026.8 (iOS; +https://tripod.benricemccarthy.com/crawler)",
+        "Tripod/63 CFNetwork/3860.200.71 Darwin/25.1.0"
+      ]
+    },
+    {
       "name": "Tubidy Fm Offline Music Player",
       "pattern": "^Tubidy( |%20)FM/\\d",
       "examples": [
