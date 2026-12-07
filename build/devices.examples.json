@@ -10,7 +10,8 @@
       "name": "Apple TV",
       "examples": [
         "apple;apple_tv;33ddb95064d1479ab37179579af23b77;;tpapi;3.200.405",
-        "AppleCoreMedia/1.0.0.20K71 (Apple TV; U; CPU OS 16_1 like Mac OS X; en_au)"
+        "AppleCoreMedia/1.0.0.20K71 (Apple TV; U; CPU OS 16_1 like Mac OS X; en_au)",
+        "TVWatchList/1.0 iOS/27.3 AppleTV/27.3 model/AppleTV14,1 hwp/t8110 build/24K5298d (3; dt:276) AMS/1"
       ]
     },
     {
@@ -24,6 +25,12 @@
       "name": "Apple Watch",
       "examples": [
         "Watch/1140 CFNetwork/3860.200.71 Darwin/25.1.0"
+      ]
+    },
+    {
+      "name": "Apple HomeView",
+      "examples": [
+        "AppleCoreMedia/1.0.0.24V526 (HomeView; U; CPU OS 27_2 like Mac OS X; en_us)"
       ]
     },
     {
@@ -206,7 +213,8 @@
         "JBL;Charge_5_Wi-Fi;ae8cc5068e6443f3b90da43a356e7578;;tpapi;3.194.61",
         "Kenwood;CR-ST700SCD;d6b97f06634d476e946238ef2b8eb4e0;;tpapi;3.198.55",
         "Audizio;Adria;902ce3b9eaa84026afcb93aa46002b5a;;tpapi;3.200.445",
-        "Argon;Stream3;bafeb878ad744864bd2021cbb5988111;;tpapi;3.200.445"
+        "Argon;Stream3;bafeb878ad744864bd2021cbb5988111;;tpapi;3.200.445",
+        "Chillo/1.0 (+https://chilloradio.com)"
       ]
     },
     {

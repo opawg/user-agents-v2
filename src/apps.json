@@ -6,6 +6,20 @@
   ],
   "entries": [
     {
+      "name": "1PodcastApp",
+      "pattern": "^1PodcastApp/\\d",
+      "description": "1PodcastApp, a podcast app for iPhone and the web",
+      "comments": "Plays and downloads made on the listener's own iPhone. The app's server sends '1PodcastAppFetcher/<version>' and is listed in bots.json.",
+      "examples": [
+        "1PodcastApp/0.1.480 (iPhone; iOS 26.1)",
+        "1PodcastApp/0.1.480 (iPad; iOS 26.1)"
+      ],
+      "urls": [
+        "https://1podcastapp.com",
+        "https://apps.apple.com/app/id6832783942"
+      ]
+    },
+    {
       "name": "Abandon",
       "pattern": "Abandon/",
       "examples": [
@@ -439,6 +453,15 @@
       ]
     },
     {
+      "name": "Apple TV",
+      "pattern": "^(TV|com.apple.tv|TVWatchList)/\\d.*AMS/",
+      "examples": [
+        "TV/1.7.3 (Macintosh; OS X 27.3; 26C5047e) AppleWebKit/2626.1.17 AMS/1 (dt:1)",
+        "com.apple.tv/1.0 iOS/27.3 model/iPhone18,4 hwp/t8150 build/24C5049d (6; dt:362) AMS/1",
+        "TVWatchList/1.0 iOS/27.3 AppleTV/27.3 model/AppleTV14,1 hwp/t8110 build/24K5298d (3; dt:276) AMS/1"
+      ]
+    },
+    {
       "name": "Arabian Business",
       "pattern": "^Arabian%20Business/\\d",
       "examples": [
@@ -589,6 +612,19 @@
       "pattern": "^Aural/",
       "examples": [
         "Aural/1.3 CFNetwork/609.1.4 Darwin/13.0.0"
+      ]
+    },
+    {
+      "name": "Aurio",
+      "pattern": "^Aurio/\\d",
+      "examples": [
+        "Aurio/3.5.0 (Android)",
+        "Aurio/94 CFNetwork/3860.700.2 Darwin/25.6.0"
+      ],
+      "urls": [
+        "https://aurio.turnstac.com",
+        "https://apps.apple.com/app/aurio/id6782649502",
+        "https://play.google.com/store/apps/details?id=com.turnstac.aurio"
       ]
     },
     {
@@ -949,6 +985,16 @@
       ]
     },
     {
+      "name": "Cadence",
+      "pattern": "^Cadence/",
+      "examples": [
+        "Cadence/1 CFNetwork/3896.100.1.1.1 Darwin/27.0.0"
+      ],
+      "urls": [
+        "https://apps.apple.com/us/app/cadence-podcast-player/id6794365851"
+      ]
+    },
+    {
       "name": "CampfireFM",
       "pattern": "^Campfire(FM)?/",
       "description": "CampfireFM",
@@ -1140,6 +1186,18 @@
       ]
     },
     {
+      "name": "Chillo",
+      "pattern": "^Chillo/\\d",
+      "description": "Chillo, a connected radio set for the home that plays live radio and podcasts",
+      "comments": "The device itself, playing in the listener's home from the enclosure URL published in the feed. There is no mobile app. The device's server is listed in bots.json as ChilloFetcher.",
+      "examples": [
+        "Chillo/1.0 (+https://chilloradio.com)"
+      ],
+      "urls": [
+        "https://chilloradio.com"
+      ]
+    },
+    {
       "name": "chorus",
       "pattern": "^chorus/",
       "examples": [
@@ -1227,6 +1285,16 @@
       "pattern": "^Club/",
       "examples": [
         "Club/126 CFNetwork/672.1.15 Darwin/14.0.0"
+      ]
+    },
+    {
+      "name": "CoGS (Apple II card)",
+      "pattern": "^CoGS/",
+      "examples": [
+        "CoGS/1.34 relay (a2cogs.com)"
+      ],
+      "urls": [
+        "https://a2cogs.com"
       ]
     },
     {
@@ -1550,6 +1618,18 @@
       ]
     },
     {
+      "name": "Dreamerie",
+      "pattern": "^Dreamerie/",
+      "description": "Sleep app that plays podcasts",
+      "urls": [
+        "https://dreamerie.app",
+        "https://apps.apple.com/us/app/dreamerie-sleep/id6818689916"
+      ],
+      "examples": [
+        "Dreamerie/1.1.0 (iOS 27.2)"
+      ]
+    },
+    {
       "name": "DriveCast",
       "pattern": "^DriveCast/",
       "examples": [
@@ -1665,6 +1745,19 @@
       ]
     },
     {
+      "name": "ELLE écoute",
+      "pattern": "^ELLE-Ecoute/",
+      "description": "Podcast app for iOS and Android.",
+      "urls": [
+        "https://apps.apple.com/fr/app/elle-%C3%A9coute/id6766200910",
+        "https://play.google.com/store/apps/details?id=com.cmi.elleecoute"
+      ],
+      "examples": [
+        "ELLE-Ecoute/1.0.7 (CMI-France; ios)",
+        "ELLE-Ecoute/1.0.7 (CMI-France; android)"
+      ]
+    },
+    {
       "name": "EMAudioPlayer",
       "pattern": "^EMAudioPlayer ",
       "examples": [
@@ -1697,6 +1790,16 @@
       "pattern": "^EQu/",
       "examples": [
         "EQu/14101 CFNetwork/711.1.12 Darwin/14.0.0"
+      ]
+    },
+    {
+      "name": "Escapepod",
+      "pattern": "^Escapepod/",
+      "examples": [
+        "Escapepod/1.6.8"
+      ],
+      "urls": [
+        "https://codeberg.org/y20k/escapepod"
       ]
     },
     {
@@ -2811,6 +2914,20 @@
       ]
     },
     {
+      "name": "Lattercast",
+      "pattern": "^Lattercast(/|%20Watch%20App/)\\d",
+      "description": "A podcast app for iPhone, iPad and Apple Watch",
+      "urls": [
+        "https://lattercast.com",
+        "https://apps.apple.com/app/id6759993583"
+      ],
+      "comments": "Every request, feeds, downloads and streams, sends Lattercast/<build> CFNetwork/… Darwin/… on iPhone and iPad, and Lattercast%20Watch%20App/<build> CFNetwork/… Darwin/… on Apple Watch.",
+      "examples": [
+        "Lattercast/44 CFNetwork/3826.500.62 Darwin/25.0.0",
+        "Lattercast%20Watch%20App/44 CFNetwork/3826.500.62 Darwin/25.0.0"
+      ]
+    },
+    {
       "name": "Laughable",
       "pattern": "^Laughable.+iOS|^Laughable/",
       "examples": [
@@ -3049,6 +3166,16 @@
       ],
       "urls": [
         "https://www.megaseg.com/"
+      ]
+    },
+    {
+      "name": "Melo",
+      "pattern": "^Melo/",
+      "examples": [
+        "Melo/1.0 (+https://themelo.in)"
+      ],
+      "urls": [
+        "https://themelo.in"
       ]
     },
     {
@@ -3430,6 +3557,17 @@
       ]
     },
     {
+      "name": "Parasocial",
+      "pattern": "^Parasocial/",
+      "examples": [
+        "Parasocial/1.0 (share preview; parasocial.fm)",
+        "Parasocial/302 (iPad14,3; iOS 27.0; +https://parasocial.fm)"
+      ],
+      "urls": [
+        "https://parasocial.fm/"
+      ]
+    },
+    {
       "name": "Parler",
       "pattern": "^Parler( Staging)?/",
       "examples": [
@@ -3578,6 +3716,17 @@
       ]
     },
     {
+      "name": "Podcast Buzz",
+      "description": "Persian podcast app and social network (web, PWA and Android).",
+      "pattern": "^PodcastBuzz/",
+      "examples": [
+        "PodcastBuzz/1.0.13 (+https://podcastbuzz.ir)"
+      ],
+      "urls": [
+        "https://podcastbuzz.ir/"
+      ]
+    },
+    {
       "name": "Podcast Player",
       "pattern": "^Podcast Player/",
       "examples": [
@@ -3690,6 +3839,19 @@
       ]
     },
     {
+      "name": "POD GOD",
+      "pattern": "^PodGod/",
+      "description": "Podcast player for Android.",
+      "svg": "pod-god.svg",
+      "urls": [
+        "https://podgod.ca/",
+        "https://play.google.com/store/apps/details?id=ca.podgod.player"
+      ],
+      "examples": [
+        "PodGod/1.0"
+      ]
+    },
+    {
       "name": "Podgrab",
       "pattern": "^Podgrab ",
       "description": "A self-hosted podcast manager/downloader/archiver tool to download podcast episodes as soon as they become live with an integrated player.",
@@ -3698,6 +3860,17 @@
       ],
       "examples": [
         "Podgrab - docker"
+      ]
+    },
+    {
+      "name": "Podhaven",
+      "pattern": "^PodHaven/",
+      "urls": [
+        "https://apps.apple.com/us/app/podhaven/id6744904018"
+      ],
+      "examples": [
+        "PodHaven/0.1",
+        "PodHaven/588 CFNetwork/3896.100.1.2.1 Darwin/27.0.0"
       ]
     },
     {
@@ -4268,6 +4441,20 @@
       ]
     },
     {
+      "name": "Shuttle Podcasts",
+      "pattern": "^ShuttlePodcasts/\\d",
+      "description": "A podcast app",
+      "urls": [
+        "https://shuttlepodcasts.app",
+        "https://play.google.com/store/apps/details?id=com.simplecityapps.shuttle.podcasts"
+      ],
+      "comments": "Not related to 'Download Shuttle'. Streaming and downloads send the same User-Agent as feed requests.",
+      "examples": [
+        "ShuttlePodcasts/2026.02.05 (Android; +https://shuttlepodcasts.app)",
+        "ShuttlePodcasts/2.4.1 (iOS; +https://shuttlepodcasts.app)"
+      ]
+    },
+    {
       "name": "SiriusXM",
       "pattern": "^SiriusXM/\\d|SXMApp|sxm-android|sxm-apple/",
       "examples": [
@@ -4756,6 +4943,18 @@
       ]
     },
     {
+      "name": "Tripod",
+      "pattern": "^Tripod/",
+      "urls": [
+        "https://tripod.benricemccarthy.com/",
+        "https://apps.apple.com/us/app/tripod-podcast-player/id6824844745"
+      ],
+      "examples": [
+        "Tripod/2026.8 (iOS; +https://tripod.benricemccarthy.com/crawler)",
+        "Tripod/63 CFNetwork/3860.200.71 Darwin/25.1.0"
+      ]
+    },
+    {
       "name": "Tubidy Fm Offline Music Player",
       "pattern": "^Tubidy( |%20)FM/\\d",
       "examples": [
@@ -5051,6 +5250,19 @@
     {
       "name": "Yapa",
       "pattern": "^yapa/"
+    },
+    {
+      "name": "Yarn",
+      "pattern": "^Yarn/\\d",
+      "description": "A podcast app for iPhone and iPad",
+      "urls": [
+        "https://yarnpodcast.app",
+        "https://apps.apple.com/us/app/yarn-podcast-player/id6815815830"
+      ],
+      "comments": "Every episode audio request sends this user agent; feed requests send Yarn/1.0 (public podcast reader). Not the JavaScript package manager, which sends a lowercase yarn/.",
+      "examples": [
+        "Yarn/1.0 (podcast downloads)"
+      ]
     },
     {
       "name": "Yoto",

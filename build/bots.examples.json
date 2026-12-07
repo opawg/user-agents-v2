@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "name": "1PodcastAppFetcher",
+      "examples": [
+        "1PodcastAppFetcher/1.0 (+https://1podcastapp.com/fetcher)",
+        "1PodcastApp/1.0 (server; +https://1podcastapp.com/fetcher)"
+      ]
+    },
+    {
       "name": "7Siters Crawler",
       "examples": [
         "7Siters/1.1 (+https://7ooo.ru/siters/)"
@@ -108,15 +115,35 @@
       ]
     },
     {
+      "name": "Apple Podcasts Scout",
+      "examples": [
+        "Podcasts/4027.210.1 CFNetwork/3896.200.61 Darwin/27.2.0 Scout/1.0"
+      ]
+    },
+    {
       "name": "Archive.org",
       "examples": [
         "Mozilla/5.0 (compatible; archive.org_bot http://archive.org/details/archive.org_bot)"
       ]
     },
     {
+      "name": "ART19 Transcoder",
+      "examples": [
+        "ART19-Transcoder-Zwei/2.0.610 (+https://art19.com) Node.js/22.23.1",
+        "ART19-Transcoder-Zwei/2.1.675 (+https://art19.com) Node.js/24.18.0",
+        "ART19-Transcoder-Zwei/2.1.708 (+https://art19.com) Node.js/24.21.0"
+      ]
+    },
+    {
       "name": "atheerfm",
       "examples": [
         "atheerfm/1 CFNetwork/758.3.15 Darwin/15.3.0"
+      ]
+    },
+    {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "examples": [
+        "Atlas Podcast Indexer/1.0 (+https://atlas.podcastdiscovery.com)"
       ]
     },
     {
@@ -229,6 +256,12 @@
       ]
     },
     {
+      "name": "Boilpoints Pointcast",
+      "examples": [
+        "Pointcast/1.0 (+https://boilpoints.com)"
+      ]
+    },
+    {
       "name": "Buck Media Monitoring",
       "examples": [
         "Buck/2.4.2; (+https://app.hypefactors.com/media-monitoring/about.html)"
@@ -300,6 +333,12 @@
       "name": "Ceramic Terracotta Crawler",
       "examples": [
         "TerraCotta https://github.com/CeramicTeam/CeramicTerracotta"
+      ]
+    },
+    {
+      "name": "ChilloFetcher",
+      "examples": [
+        "ChilloFetcher/1.0 (+https://chilloradio.com)"
       ]
     },
     {
@@ -419,6 +458,12 @@
       ]
     },
     {
+      "name": "DistillPod",
+      "examples": [
+        "DistillPod/1.0 (+https://distillpod.app/about)"
+      ]
+    },
+    {
       "name": "DotBot",
       "examples": [
         "Mozilla/5.0 (compatible; DotBot/1.1; http://www.opensiteexplorer.org/dotbot, help@moz.com)",
@@ -432,6 +477,12 @@
       ]
     },
     {
+      "name": "DreamerieBot",
+      "examples": [
+        "DreamerieBot/1.0 (+https://dreamerie.app)"
+      ]
+    },
+    {
       "name": "DuckDuckBot",
       "examples": [
         "Mozilla/5.0 (compatible; DuckDuckBot-Https/1.1; https://duckduckgo.com/duckduckbot)"
@@ -441,6 +492,18 @@
       "name": "DutchPodcastScraper",
       "examples": [
         "DutchPodcastScraper/1.0 (research; episode audio collection)"
+      ]
+    },
+    {
+      "name": "DYORfunds",
+      "examples": [
+        "DYORfunds/1.0 (+https://dyorfunds.com; podcast insight processor)"
+      ]
+    },
+    {
+      "name": "Écrisode",
+      "examples": [
+        "Ecrisode/1.0 (+https://ecrisode.com)"
       ]
     },
     {
@@ -460,7 +523,10 @@
         "facebookplatform/1.0 (+http://developers.facebook.com)",
         "acebookexternalhit/1.0 (+http://www.facebook.com/externalhit_uatext.php)",
         "meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)",
-        "\"meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)\""
+        "\"meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)\"",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)"
       ]
     },
     {
@@ -530,6 +596,12 @@
       ]
     },
     {
+      "name": "Google Lens",
+      "examples": [
+        "Google-Lens"
+      ]
+    },
+    {
       "name": "Googlebot",
       "examples": [
         "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.96 Mobile Safari/537.36 (compatible; Googlebot/2.1; http://www.google.com/bot.html)",
@@ -593,6 +665,12 @@
       ]
     },
     {
+      "name": "InvisibleNetwork PodcastCheck",
+      "examples": [
+        "Mozilla/5.0 (compatible; InvisibleNetwork-PodcastCheck/1.0; +https://invisiblenetwork.ai/about#podcasts)"
+      ]
+    },
+    {
       "name": "iono.fm feed importer",
       "examples": [
         "iono/feed_importer"
@@ -652,6 +730,12 @@
       "name": "libwww-perl",
       "examples": [
         "LWP::Simple/6.34 libwww-perl/6.34"
+      ]
+    },
+    {
+      "name": "Lightpanda",
+      "examples": [
+        "Lightpanda/1.0"
       ]
     },
     {
@@ -984,6 +1068,12 @@
       ]
     },
     {
+      "name": "Podcast Buzz Transcriber",
+      "examples": [
+        "PodcastBuzzBot-Transcriber/1.0 (+https://podcastbuzz.ir/bot)"
+      ]
+    },
+    {
       "name": "Podcast Downloader",
       "examples": [
         "podcast-downloader",
@@ -1224,6 +1314,12 @@
       ]
     },
     {
+      "name": "PodRecast",
+      "examples": [
+        "PodRecast/1.0 (+https://podrecast.wearesongbird.com)"
+      ]
+    },
+    {
       "name": "Podroll Analyzer",
       "examples": [
         "pdrl.fm Analyzer / 1.0.0"
@@ -1292,6 +1388,12 @@
       "name": "PodwatchPro",
       "examples": [
         "Podwatch-Pro Crawler"
+      ]
+    },
+    {
+      "name": "Podzone",
+      "examples": [
+        "Podzone/1.0 (+https://podzone.fm; podcast indexing)"
       ]
     },
     {
@@ -1429,6 +1531,12 @@
       ]
     },
     {
+      "name": "Sedgem",
+      "examples": [
+        "Sedgem/1.0 (+https://sedgem.com; local transcription worker)"
+      ]
+    },
+    {
       "name": "SEMrushBot",
       "examples": [
         "Mozilla/5.0 (compatible; SemrushBot/6~bl; http://www.semrush.com/bot.html)",
@@ -1470,6 +1578,12 @@
       "name": "Snapchat Bot",
       "examples": [
         "Snap URL Preview Service; bot; snapchat; https://developers.snap.com/robots"
+      ]
+    },
+    {
+      "name": "Soundcast",
+      "examples": [
+        "Soundcast/1.0 (+https://soundcast.cc)"
       ]
     },
     {
@@ -1516,6 +1630,12 @@
       ]
     },
     {
+      "name": "SputnikTranscribe",
+      "examples": [
+        "Mozilla/5.0 (compatible; SputnikTranscribe/1.0; +https://sputnikintelligence.com)"
+      ]
+    },
+    {
       "name": "Substack Content Fetcher",
       "examples": [
         "SubstackContentFetch/1.0 (https://substack.com/)"
@@ -1525,6 +1645,12 @@
       "name": "SummarizeCasts",
       "examples": [
         "Mozilla/5.0 (compatible; SummarizeCasts-Worker/1.0)"
+      ]
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "examples": [
+        "SUN/1.0 (podcast player; +https://sunapp.ai)"
       ]
     },
     {
@@ -1563,6 +1689,12 @@
       "name": "Tiny Tiny RSS",
       "examples": [
         "Tiny Tiny RSS/22.12-c30b24d09 (Unsupported) (https://tt-rss.org/)"
+      ]
+    },
+    {
+      "name": "TrackPodcasts",
+      "examples": [
+        "Mozilla/5.0 (compatible; TrackPodcasts/1.0; +https://trackpodcasts.com)"
       ]
     },
     {
@@ -1611,6 +1743,12 @@
       "name": "UniversalFeedParser",
       "examples": [
         "UniversalFeedParser/3.3 +http://feedparser.org/"
+      ]
+    },
+    {
+      "name": "Uoink",
+      "examples": [
+        "Uoink/3.1 (+https://uoink.video)"
       ]
     },
     {

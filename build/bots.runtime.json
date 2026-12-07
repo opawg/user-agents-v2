@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "name": "1PodcastAppFetcher",
+      "pattern": "^1PodcastApp(Fetcher/|/[\\d.]+ \\(server;)"
+    },
+    {
       "name": "7Siters Crawler",
       "pattern": "^7Siters"
     },
@@ -73,6 +77,10 @@
       "pattern": "(iTMS|itunesstored|itms)"
     },
     {
+      "name": "Apple Podcasts Scout",
+      "pattern": "CFNetwork/.* Scout/"
+    },
+    {
       "name": "Applebot",
       "pattern": "^Applebot/"
     },
@@ -81,8 +89,16 @@
       "pattern": "archive\\.org_bot"
     },
     {
+      "name": "ART19 Transcoder",
+      "pattern": "^ART19-Transcoder-"
+    },
+    {
       "name": "atheerfm",
       "pattern": "^atheerfm/"
+    },
+    {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "pattern": "^Atlas Podcast Indexer/"
     },
     {
       "name": "atlas-transcribe",
@@ -161,6 +177,10 @@
       "pattern": "bne\\.es_bot; https://www\\.bne\\.es"
     },
     {
+      "name": "Boilpoints Pointcast",
+      "pattern": "^Pointcast/"
+    },
+    {
       "name": "Buck Media Monitoring",
       "pattern": "^Buck/\\d"
     },
@@ -211,6 +231,10 @@
     {
       "name": "Chartable",
       "pattern": "^Trackable/"
+    },
+    {
+      "name": "ChilloFetcher",
+      "pattern": "^ChilloFetcher/"
     },
     {
       "name": "Christianity at Scale Bot",
@@ -301,6 +325,10 @@
       "pattern": "^Digg "
     },
     {
+      "name": "DistillPod",
+      "pattern": "^DistillPod/"
+    },
+    {
       "name": "dorada",
       "pattern": "support@dorada\\.co\\.uk"
     },
@@ -313,6 +341,10 @@
       "pattern": "downcast feed consumer/"
     },
     {
+      "name": "DreamerieBot",
+      "pattern": "^DreamerieBot/"
+    },
+    {
       "name": "DuckDuckBot",
       "pattern": "DuckDuckBot"
     },
@@ -321,12 +353,20 @@
       "pattern": "^DutchPodcastScraper/"
     },
     {
+      "name": "DYORfunds",
+      "pattern": "^DYORfunds/"
+    },
+    {
+      "name": "Écrisode",
+      "pattern": "^Ecrisode/"
+    },
+    {
       "name": "F-Secure Riddler",
       "pattern": "^Riddler "
     },
     {
       "name": "Facebook Bot",
-      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|^\"?meta-externalagent/\\d"
+      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|meta-external(agent|fetcher)/\\d|meta-webindexer/\\d"
     },
     {
       "name": "Feedly",
@@ -377,6 +417,10 @@
       "pattern": "^GoogleAgent-URLContext"
     },
     {
+      "name": "Google Lens",
+      "pattern": "^Google-Lens$"
+    },
+    {
       "name": "Google Podcasts Manager",
       "pattern": "Google-Podcast"
     },
@@ -415,6 +459,10 @@
     {
       "name": "Internet Archive",
       "pattern": "Archive-It;|web\\.archive\\.org"
+    },
+    {
+      "name": "InvisibleNetwork PodcastCheck",
+      "pattern": "InvisibleNetwork-PodcastCheck/"
     },
     {
       "name": "iono.fm feed importer",
@@ -459,6 +507,10 @@
     {
       "name": "libwww-perl",
       "pattern": "^libwww-perl| libwww-perl"
+    },
+    {
+      "name": "Lightpanda",
+      "pattern": "^Lightpanda/"
     },
     {
       "name": "LinkPreview",
@@ -685,6 +737,10 @@
       "pattern": "^PodcastArchiver/"
     },
     {
+      "name": "Podcast Buzz Transcriber",
+      "pattern": "^PodcastBuzzBot-Transcriber/"
+    },
+    {
       "name": "Podcast Downloader",
       "pattern": "^podcast-downloader$| podcast-downloader/"
     },
@@ -853,6 +909,10 @@
       "pattern": "^pod-rank-downloader/"
     },
     {
+      "name": "PodRecast",
+      "pattern": "^PodRecast/"
+    },
+    {
       "name": "Podroll Analyzer",
       "pattern": "^pdrl\\.fm "
     },
@@ -899,6 +959,10 @@
     {
       "name": "PodwatchPro",
       "pattern": "Podwatch-Pro Crawler"
+    },
+    {
+      "name": "Podzone",
+      "pattern": "^Podzone/"
     },
     {
       "name": "private-podcast-puller",
@@ -997,6 +1061,10 @@
       "pattern": "^SearchAtlas.*Crawler"
     },
     {
+      "name": "Sedgem",
+      "pattern": "^Sedgem/"
+    },
+    {
       "name": "SEMrushBot",
       "pattern": "SemrushBot/|^SEMrushBot$"
     },
@@ -1023,6 +1091,10 @@
     {
       "name": "Snapchat Bot",
       "pattern": "://developers\\.snap\\.com/robots"
+    },
+    {
+      "name": "Soundcast",
+      "pattern": "^Soundcast/"
     },
     {
       "name": "SoundMadeSeen",
@@ -1057,6 +1129,10 @@
       "pattern": "^spotify-rss-whisper-pipeline/"
     },
     {
+      "name": "SputnikTranscribe",
+      "pattern": "SputnikTranscribe/"
+    },
+    {
       "name": "Stitcher Bot",
       "pattern": "^StitcherBot"
     },
@@ -1067,6 +1143,10 @@
     {
       "name": "SummarizeCasts",
       "pattern": "SummarizeCasts-Worker/"
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "pattern": "^SUN/[0-9]"
     },
     {
       "name": "SupportingCast",
@@ -1091,6 +1171,10 @@
     {
       "name": "Tiny Tiny RSS",
       "pattern": "^Tiny Tiny RSS/"
+    },
+    {
+      "name": "TrackPodcasts",
+      "pattern": "TrackPodcasts/"
     },
     {
       "name": "TranscribeServer",
@@ -1135,6 +1219,10 @@
     {
       "name": "UniversalFeedParser",
       "pattern": "^UniversalFeedParser/"
+    },
+    {
+      "name": "Uoink",
+      "pattern": "^Uoink/"
     },
     {
       "name": "UptimeRobot",

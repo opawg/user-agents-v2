@@ -1,6 +1,10 @@
 {
   "entries": [
     {
+      "name": "1PodcastApp",
+      "pattern": "^1PodcastApp/\\d"
+    },
+    {
       "name": "Abandon",
       "pattern": "Abandon/"
     },
@@ -181,6 +185,10 @@
       "pattern": "^Recordatorios/"
     },
     {
+      "name": "Apple TV",
+      "pattern": "^(TV|com.apple.tv|TVWatchList)/\\d.*AMS/"
+    },
+    {
       "name": "Arabian Business",
       "pattern": "^Arabian%20Business/\\d"
     },
@@ -243,6 +251,10 @@
     {
       "name": "Aural",
       "pattern": "^Aural/"
+    },
+    {
+      "name": "Aurio",
+      "pattern": "^Aurio/\\d"
     },
     {
       "name": "Aurora",
@@ -425,6 +437,10 @@
       "pattern": "iOS Bygdanytt Hermes/"
     },
     {
+      "name": "Cadence",
+      "pattern": "^Cadence/"
+    },
+    {
       "name": "CampfireFM",
       "pattern": "^Campfire(FM)?/"
     },
@@ -505,6 +521,10 @@
       "pattern": "^Childress/"
     },
     {
+      "name": "Chillo",
+      "pattern": "^Chillo/\\d"
+    },
+    {
       "name": "chorus",
       "pattern": "^chorus/"
     },
@@ -547,6 +567,10 @@
     {
       "name": "Club",
       "pattern": "^Club/"
+    },
+    {
+      "name": "CoGS (Apple II card)",
+      "pattern": "^CoGS/"
     },
     {
       "name": "Commotion",
@@ -701,6 +725,10 @@
       "pattern": "^DowntonAppy/"
     },
     {
+      "name": "Dreamerie",
+      "pattern": "^Dreamerie/"
+    },
+    {
       "name": "DriveCast",
       "pattern": "^DriveCast/"
     },
@@ -753,6 +781,10 @@
       "pattern": "^Elevation_Health/"
     },
     {
+      "name": "ELLE écoute",
+      "pattern": "^ELLE-Ecoute/"
+    },
+    {
       "name": "EMAudioPlayer",
       "pattern": "^EMAudioPlayer "
     },
@@ -771,6 +803,10 @@
     {
       "name": "EQu",
       "pattern": "^EQu/"
+    },
+    {
+      "name": "Escapepod",
+      "pattern": "^Escapepod/"
     },
     {
       "name": "EvanApp",
@@ -1273,6 +1309,10 @@
       "pattern": "^labs/"
     },
     {
+      "name": "Lattercast",
+      "pattern": "^Lattercast(/|%20Watch%20App/)\\d"
+    },
+    {
       "name": "Laughable",
       "pattern": "^Laughable.+iOS|^Laughable/"
     },
@@ -1383,6 +1423,10 @@
     {
       "name": "MegaSeg",
       "pattern": "^MegaSeg/\\d"
+    },
+    {
+      "name": "Melo",
+      "pattern": "^Melo/"
     },
     {
       "name": "Menucast",
@@ -1537,6 +1581,10 @@
       "pattern": "(^Pandora/| Pandora/)"
     },
     {
+      "name": "Parasocial",
+      "pattern": "^Parasocial/"
+    },
+    {
       "name": "Parler",
       "pattern": "^Parler( Staging)?/"
     },
@@ -1597,6 +1645,10 @@
       "pattern": "janwh/podcast-archiver"
     },
     {
+      "name": "Podcast Buzz",
+      "pattern": "^PodcastBuzz/"
+    },
+    {
       "name": "Podcast Player",
       "pattern": "^Podcast Player/"
     },
@@ -1649,8 +1701,16 @@
       "pattern": "^Podfriend"
     },
     {
+      "name": "POD GOD",
+      "pattern": "^PodGod/"
+    },
+    {
       "name": "Podgrab",
       "pattern": "^Podgrab "
+    },
+    {
+      "name": "Podhaven",
+      "pattern": "^PodHaven/"
     },
     {
       "name": "Podhero",
@@ -1869,6 +1929,10 @@
       "pattern": "^Shadow"
     },
     {
+      "name": "Shuttle Podcasts",
+      "pattern": "^ShuttlePodcasts/\\d"
+    },
+    {
       "name": "SiriusXM",
       "pattern": "^SiriusXM/\\d|SXMApp|sxm-android|sxm-apple/"
     },
@@ -2073,6 +2137,10 @@
       "pattern": "^TREBLE/"
     },
     {
+      "name": "Tripod",
+      "pattern": "^Tripod/"
+    },
+    {
       "name": "Tubidy Fm Offline Music Player",
       "pattern": "^Tubidy( |%20)FM/\\d"
     },
@@ -2199,6 +2267,10 @@
     {
       "name": "Yapa",
       "pattern": "^yapa/"
+    },
+    {
+      "name": "Yarn",
+      "pattern": "^Yarn/\\d"
     },
     {
       "name": "Yoto",

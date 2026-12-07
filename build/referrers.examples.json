@@ -305,6 +305,13 @@
       ]
     },
     {
+      "name": "Podcast Buzz",
+      "examples": [
+        "https://podcastbuzz.ir/",
+        "https://www.podcastbuzz.ir/"
+      ]
+    },
+    {
       "name": "Podcast Index",
       "examples": [
         "https://podcastindex.org/"
@@ -446,6 +453,14 @@
       "name": "WNYC",
       "examples": [
         "https://wnyc.org/"
+      ]
+    },
+    {
+      "name": "Wolf Paw TV",
+      "examples": [
+        "https://wolfpawtv.com/",
+        "https://wolfpawradionetwork.com/",
+        "https://www.wolfpawradionetwork.com/"
       ]
     }
   ]

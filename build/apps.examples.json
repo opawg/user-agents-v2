@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "name": "1PodcastApp",
+      "examples": [
+        "1PodcastApp/0.1.480 (iPhone; iOS 26.1)",
+        "1PodcastApp/0.1.480 (iPad; iOS 26.1)"
+      ]
+    },
+    {
       "name": "Abandon",
       "examples": [
         "Abandon/1.15.28.58.6 CFNetwork/711.3.18 Darwin/14.0.0"
@@ -338,6 +345,14 @@
       ]
     },
     {
+      "name": "Apple TV",
+      "examples": [
+        "TV/1.7.3 (Macintosh; OS X 27.3; 26C5047e) AppleWebKit/2626.1.17 AMS/1 (dt:1)",
+        "com.apple.tv/1.0 iOS/27.3 model/iPhone18,4 hwp/t8150 build/24C5049d (6; dt:362) AMS/1",
+        "TVWatchList/1.0 iOS/27.3 AppleTV/27.3 model/AppleTV14,1 hwp/t8110 build/24K5298d (3; dt:276) AMS/1"
+      ]
+    },
+    {
       "name": "Arabian Business",
       "examples": [
         "Arabian%20Business/21687 CFNetwork/1568.200.51 Darwin/24.1.0"
@@ -433,6 +448,13 @@
       "name": "Aural",
       "examples": [
         "Aural/1.3 CFNetwork/609.1.4 Darwin/13.0.0"
+      ]
+    },
+    {
+      "name": "Aurio",
+      "examples": [
+        "Aurio/3.5.0 (Android)",
+        "Aurio/94 CFNetwork/3860.700.2 Darwin/25.6.0"
       ]
     },
     {
@@ -697,6 +719,12 @@
       ]
     },
     {
+      "name": "Cadence",
+      "examples": [
+        "Cadence/1 CFNetwork/3896.100.1.1.1 Darwin/27.0.0"
+      ]
+    },
+    {
       "name": "CampfireFM",
       "examples": [
         "Campfire/2.0.2 (Build 123) Android/15 (SDK 35)",
@@ -829,6 +857,12 @@
       ]
     },
     {
+      "name": "Chillo",
+      "examples": [
+        "Chillo/1.0 (+https://chilloradio.com)"
+      ]
+    },
+    {
       "name": "chorus",
       "examples": [
         "chorus/698 CFNetwork/811.5.4 Darwin/16.6.0"
@@ -890,6 +924,12 @@
       "name": "Club",
       "examples": [
         "Club/126 CFNetwork/672.1.15 Darwin/14.0.0"
+      ]
+    },
+    {
+      "name": "CoGS (Apple II card)",
+      "examples": [
+        "CoGS/1.34 relay (a2cogs.com)"
       ]
     },
     {
@@ -1134,6 +1174,12 @@
       ]
     },
     {
+      "name": "Dreamerie",
+      "examples": [
+        "Dreamerie/1.1.0 (iOS 27.2)"
+      ]
+    },
+    {
       "name": "DriveCast",
       "examples": [
         "DriveCast/2.9 CFNetwork/609.1.4 Darwin/13.0.0"
@@ -1217,6 +1263,13 @@
       ]
     },
     {
+      "name": "ELLE écoute",
+      "examples": [
+        "ELLE-Ecoute/1.0.7 (CMI-France; ios)",
+        "ELLE-Ecoute/1.0.7 (CMI-France; android)"
+      ]
+    },
+    {
       "name": "EMAudioPlayer",
       "examples": [
         "EMAudioPlayer 2.9.7 (720) / Android 6.0.1 / MotoG3"
@@ -1244,6 +1297,12 @@
       "name": "EQu",
       "examples": [
         "EQu/14101 CFNetwork/711.1.12 Darwin/14.0.0"
+      ]
+    },
+    {
+      "name": "Escapepod",
+      "examples": [
+        "Escapepod/1.6.8"
       ]
     },
     {
@@ -2076,6 +2135,13 @@
       ]
     },
     {
+      "name": "Lattercast",
+      "examples": [
+        "Lattercast/44 CFNetwork/3826.500.62 Darwin/25.0.0",
+        "Lattercast%20Watch%20App/44 CFNetwork/3826.500.62 Darwin/25.0.0"
+      ]
+    },
+    {
       "name": "Laughable",
       "examples": [
         "Laughable/2.1.6.1 CFNetwork/808.1.4 Darwin/16.1.0"
@@ -2237,6 +2303,12 @@
       "name": "MegaSeg",
       "examples": [
         "MegaSeg/6.3.2b11"
+      ]
+    },
+    {
+      "name": "Melo",
+      "examples": [
+        "Melo/1.0 (+https://themelo.in)"
       ]
     },
     {
@@ -2513,6 +2585,13 @@
       ]
     },
     {
+      "name": "Parasocial",
+      "examples": [
+        "Parasocial/1.0 (share preview; parasocial.fm)",
+        "Parasocial/302 (iPad14,3; iOS 27.0; +https://parasocial.fm)"
+      ]
+    },
+    {
       "name": "Parler",
       "examples": [
         "Parler Staging/542 CFNetwork/978.0.7 Darwin/18.7.0"
@@ -2609,6 +2688,12 @@
       ]
     },
     {
+      "name": "Podcast Buzz",
+      "examples": [
+        "PodcastBuzz/1.0.13 (+https://podcastbuzz.ir)"
+      ]
+    },
+    {
       "name": "Podcast Player",
       "examples": [
         "Podcast Player/1.0 (phone;android RMX3195_11_A.18)"
@@ -2688,9 +2773,22 @@
       ]
     },
     {
+      "name": "POD GOD",
+      "examples": [
+        "PodGod/1.0"
+      ]
+    },
+    {
       "name": "Podgrab",
       "examples": [
         "Podgrab - docker"
+      ]
+    },
+    {
+      "name": "Podhaven",
+      "examples": [
+        "PodHaven/0.1",
+        "PodHaven/588 CFNetwork/3896.100.1.2.1 Darwin/27.0.0"
       ]
     },
     {
@@ -3037,6 +3135,13 @@
       ]
     },
     {
+      "name": "Shuttle Podcasts",
+      "examples": [
+        "ShuttlePodcasts/2026.02.05 (Android; +https://shuttlepodcasts.app)",
+        "ShuttlePodcasts/2.4.1 (iOS; +https://shuttlepodcasts.app)"
+      ]
+    },
+    {
       "name": "SiriusXM",
       "examples": [
         "SiriusXM/1608138304 CFNetwork/1206 Darwin/20.1.0",
@@ -3360,6 +3465,13 @@
       ]
     },
     {
+      "name": "Tripod",
+      "examples": [
+        "Tripod/2026.8 (iOS; +https://tripod.benricemccarthy.com/crawler)",
+        "Tripod/63 CFNetwork/3860.200.71 Darwin/25.1.0"
+      ]
+    },
+    {
       "name": "Tubidy Fm Offline Music Player",
       "examples": [
         "Tubidy FM/1 CFNetwork/1335.0.3.4 Darwin/21.6.0",
@@ -3556,6 +3668,12 @@
       "examples": [
         "Yandex.Music/2019-11-01.trunk.5885661",
         "Ya.Music/2022-10-06.trunk.10125214"
+      ]
+    },
+    {
+      "name": "Yarn",
+      "examples": [
+        "Yarn/1.0 (podcast downloads)"
       ]
     },
     {

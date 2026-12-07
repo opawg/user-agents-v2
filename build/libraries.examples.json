@@ -206,6 +206,12 @@
       ]
     },
     {
+      "name": "Liquidsoap",
+      "examples": [
+        "Liquidsoap/2.4.6 (Unix; OCaml 4.14.2)"
+      ]
+    },
+    {
       "name": "lua-resty-http",
       "examples": [
         "lua-resty-http/0.07 (Lua) ngx_lua/10025"

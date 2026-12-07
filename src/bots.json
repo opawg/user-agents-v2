@@ -5,6 +5,19 @@
   "$schema": "https://raw.githubusercontent.com/opawg/user-agents-v2/master/schemas/patterns.schema.json",
   "entries": [
     {
+      "name": "1PodcastAppFetcher",
+      "pattern": "^1PodcastApp(Fetcher/|/[\\d.]+ \\(server;)",
+      "description": "Server-side feed, side-file and audio fetcher of the 1PodcastApp podcast app",
+      "comments": "Polls public feeds with conditional requests and fetches the covers, chapters and transcripts they name. For the shows it processes, it fetches one copy of each new episode's audio (from the enclosure with measurement prefixes removed) for transcripts, chapters and an archive: never refetched automatically, never served to listeners. Listener plays and downloads come from the listener's own device (the 1PodcastApp entry in apps.json) or browser, never from this server. On 2026-11-11, before the rename, it sent '1PodcastApp/1.0 (server; +https://1podcastapp.com/fetcher)', which this pattern also matches.",
+      "examples": [
+        "1PodcastAppFetcher/1.0 (+https://1podcastapp.com/fetcher)",
+        "1PodcastApp/1.0 (server; +https://1podcastapp.com/fetcher)"
+      ],
+      "urls": [
+        "https://1podcastapp.com/fetcher"
+      ]
+    },
+    {
       "name": "7Siters Crawler",
       "pattern": "^7Siters",
       "examples": [
@@ -172,6 +185,17 @@
       "pattern": "(iTMS|itunesstored|itms)"
     },
     {
+      "name": "Apple Podcasts Scout",
+      "pattern": "CFNetwork/.* Scout/",
+      "comments": "Apple Podcasts' scouting player, which checks links and file details. It sends the app's user agent with a trailing Scout token (confirmed by Apple Podcasts Operations).",
+      "examples": [
+        "Podcasts/4027.210.1 CFNetwork/3896.200.61 Darwin/27.2.0 Scout/1.0"
+      ],
+      "urls": [
+        "https://developer.apple.com/documentation/http-live-streaming/downloads-and-playback#Recognize-Apple-Podcasts-user-agent-strings"
+      ]
+    },
+    {
       "name": "Applebot",
       "pattern": "^Applebot/",
       "description": "Applebot is the web crawler for Apple. Products like Siri and Spotlight Suggestions use Applebot.",
@@ -191,10 +215,29 @@
       ]
     },
     {
+      "name": "ART19 Transcoder",
+      "pattern": "^ART19-Transcoder-",
+      "examples": [
+        "ART19-Transcoder-Zwei/2.0.610 (+https://art19.com) Node.js/22.23.1",
+        "ART19-Transcoder-Zwei/2.1.675 (+https://art19.com) Node.js/24.18.0",
+        "ART19-Transcoder-Zwei/2.1.708 (+https://art19.com) Node.js/24.21.0"
+      ]
+    },
+    {
       "name": "atheerfm",
       "pattern": "^atheerfm/",
       "examples": [
         "atheerfm/1 CFNetwork/758.3.15 Darwin/15.3.0"
+      ]
+    },
+    {
+      "name": "Atlas Podcast Indexer (Podcast Discovery)",
+      "pattern": "^Atlas Podcast Indexer/",
+      "examples": [
+        "Atlas Podcast Indexer/1.0 (+https://atlas.podcastdiscovery.com)"
+      ],
+      "urls": [
+        "https://atlas.podcastdiscovery.com"
       ]
     },
     {
@@ -348,6 +391,16 @@
       ]
     },
     {
+      "name": "Boilpoints Pointcast",
+      "pattern": "^Pointcast/",
+      "examples": [
+        "Pointcast/1.0 (+https://boilpoints.com)"
+      ],
+      "urls": [
+        "https://boilpoints.com"
+      ]
+    },
+    {
       "name": "Buck Media Monitoring",
       "pattern": "^Buck/\\d",
       "examples": [
@@ -456,6 +509,18 @@
       "pattern": "^Trackable/",
       "urls": [
         "https://chartable.com/"
+      ]
+    },
+    {
+      "name": "ChilloFetcher",
+      "pattern": "^ChilloFetcher/",
+      "description": "Server-side feed and artwork fetcher of the Chillo radio device",
+      "comments": "Reads public feeds once a day to list new episodes, and fetches the covers and logos they name. It never fetches episode audio and never serves audio to listeners: plays come from the device (the Chillo entry in apps.json).",
+      "examples": [
+        "ChilloFetcher/1.0 (+https://chilloradio.com)"
+      ],
+      "urls": [
+        "https://chilloradio.com"
       ]
     },
     {
@@ -634,6 +699,16 @@
       ]
     },
     {
+      "name": "DistillPod",
+      "pattern": "^DistillPod/",
+      "examples": [
+        "DistillPod/1.0 (+https://distillpod.app/about)"
+      ],
+      "urls": [
+        "https://distillpod.app/about"
+      ]
+    },
+    {
       "name": "dorada",
       "pattern": "support@dorada\\.co\\.uk"
     },
@@ -653,6 +728,18 @@
       ]
     },
     {
+      "name": "DreamerieBot",
+      "pattern": "^DreamerieBot/",
+      "description": "Feed and audio fetcher for Dreamerie",
+      "urls": [
+        "https://dreamerie.app"
+      ],
+      "comments": "Contact support at dreamerie dot app.",
+      "examples": [
+        "DreamerieBot/1.0 (+https://dreamerie.app)"
+      ]
+    },
+    {
       "name": "DuckDuckBot",
       "pattern": "DuckDuckBot",
       "examples": [
@@ -667,6 +754,26 @@
       ]
     },
     {
+      "name": "DYORfunds",
+      "pattern": "^DYORfunds/",
+      "examples": [
+        "DYORfunds/1.0 (+https://dyorfunds.com; podcast insight processor)"
+      ],
+      "urls": [
+        "https://dyorfunds.com"
+      ]
+    },
+    {
+      "name": "Écrisode",
+      "pattern": "^Ecrisode/",
+      "examples": [
+        "Ecrisode/1.0 (+https://ecrisode.com)"
+      ],
+      "urls": [
+        "https://ecrisode.com"
+      ]
+    },
+    {
       "name": "F-Secure Riddler",
       "pattern": "^Riddler ",
       "description": "an online research project which investigates algorithms for mapping the topology of the Internet",
@@ -676,9 +783,10 @@
     },
     {
       "name": "Facebook Bot",
-      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|^\"?meta-externalagent/\\d",
+      "pattern": "FacebookBot|f?acebookexternalhit/?|^podcastbot$|Facebot|facebookexternalua|^facebookplatform/|meta-external(agent|fetcher)/\\d|meta-webindexer/\\d",
       "urls": [
-        "https://www.facebook.com/externalhit_uatext.php"
+        "https://www.facebook.com/externalhit_uatext.php",
+        "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers"
       ],
       "comments": "The podcastbot UA appears to be part of Facebook Podcasts onboarding",
       "examples": [
@@ -690,7 +798,10 @@
         "facebookplatform/1.0 (+http://developers.facebook.com)",
         "acebookexternalhit/1.0 (+http://www.facebook.com/externalhit_uatext.php)",
         "meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)",
-        "\"meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)\""
+        "\"meta-externalagent/1.1 ( https://developers.facebook.com/docs/sharing/webmasters/crawler)\"",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))",
+        "meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)"
       ]
     },
     {
@@ -796,6 +907,17 @@
       ]
     },
     {
+      "name": "Google Lens",
+      "pattern": "^Google-Lens$",
+      "examples": [
+        "Google-Lens"
+      ],
+      "urls": [
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers"
+      ],
+      "comments": "Google Lens fetches webpages in response to visual searches initiated by users."
+    },
+    {
       "name": "Google Podcasts Manager",
       "pattern": "Google-Podcast"
     },
@@ -885,6 +1007,16 @@
       "examples": [
         "Mozilla/5.0 (compatible; special_archiver; Archive-It; http://archive-it.org/files/site-owners-special.html)",
         "ia_archiver-web.archive.org"
+      ]
+    },
+    {
+      "name": "InvisibleNetwork PodcastCheck",
+      "pattern": "InvisibleNetwork-PodcastCheck/",
+      "examples": [
+        "Mozilla/5.0 (compatible; InvisibleNetwork-PodcastCheck/1.0; +https://invisiblenetwork.ai/about#podcasts)"
+      ],
+      "urls": [
+        "https://invisiblenetwork.ai/about"
       ]
     },
     {
@@ -980,6 +1112,16 @@
       "pattern": "^libwww-perl| libwww-perl",
       "examples": [
         "LWP::Simple/6.34 libwww-perl/6.34"
+      ]
+    },
+    {
+      "name": "Lightpanda",
+      "pattern": "^Lightpanda/",
+      "examples": [
+        "Lightpanda/1.0"
+      ],
+      "urls": [
+        "https://lightpanda.io/"
       ]
     },
     {
@@ -1477,6 +1619,16 @@
       ]
     },
     {
+      "name": "Podcast Buzz Transcriber",
+      "pattern": "^PodcastBuzzBot-Transcriber/",
+      "examples": [
+        "PodcastBuzzBot-Transcriber/1.0 (+https://podcastbuzz.ir/bot)"
+      ],
+      "urls": [
+        "https://podcastbuzz.ir/bot"
+      ]
+    },
+    {
       "name": "Podcast Downloader",
       "pattern": "^podcast-downloader$| podcast-downloader/",
       "examples": [
@@ -1843,6 +1995,16 @@
       ]
     },
     {
+      "name": "PodRecast",
+      "pattern": "^PodRecast/",
+      "examples": [
+        "PodRecast/1.0 (+https://podrecast.wearesongbird.com)"
+      ],
+      "urls": [
+        "https://podrecast.wearesongbird.com"
+      ]
+    },
+    {
       "name": "Podroll Analyzer",
       "pattern": "^pdrl\\.fm ",
       "examples": [
@@ -1946,6 +2108,16 @@
       "description": "PodwatchPro is a podcast analytics software. This user agent is for crawling podcast data.",
       "urls": [
         "https://www.agma-mmc.de/media-analyse/ma-podcast"
+      ]
+    },
+    {
+      "name": "Podzone",
+      "pattern": "^Podzone/",
+      "examples": [
+        "Podzone/1.0 (+https://podzone.fm; podcast indexing)"
+      ],
+      "urls": [
+        "https://podzone.fm"
       ]
     },
     {
@@ -2141,6 +2313,16 @@
       ]
     },
     {
+      "name": "Sedgem",
+      "pattern": "^Sedgem/",
+      "examples": [
+        "Sedgem/1.0 (+https://sedgem.com; local transcription worker)"
+      ],
+      "urls": [
+        "https://sedgem.com"
+      ]
+    },
+    {
       "name": "SEMrushBot",
       "pattern": "SemrushBot/|^SEMrushBot$",
       "examples": [
@@ -2195,6 +2377,16 @@
       "pattern": "://developers\\.snap\\.com/robots",
       "examples": [
         "Snap URL Preview Service; bot; snapchat; https://developers.snap.com/robots"
+      ]
+    },
+    {
+      "name": "Soundcast",
+      "pattern": "^Soundcast/",
+      "examples": [
+        "Soundcast/1.0 (+https://soundcast.cc)"
+      ],
+      "urls": [
+        "https://soundcast.cc"
       ]
     },
     {
@@ -2275,6 +2467,15 @@
       ],
       "examples": [
         "StaticRadioBot/1.0 (+https://staticradio.app; audio analysis, not a listener)"
+    },
+    {
+      "name": "SputnikTranscribe",
+      "pattern": "SputnikTranscribe/",
+      "examples": [
+        "Mozilla/5.0 (compatible; SputnikTranscribe/1.0; +https://sputnikintelligence.com)"
+      ],
+      "urls": [
+        "https://sputnikintelligence.com"
       ]
     },
     {
@@ -2293,6 +2494,16 @@
       "pattern": "SummarizeCasts-Worker/",
       "examples": [
         "Mozilla/5.0 (compatible; SummarizeCasts-Worker/1.0)"
+      ]
+    },
+    {
+      "name": "SUN (sunapp.ai)",
+      "pattern": "^SUN/[0-9]",
+      "examples": [
+        "SUN/1.0 (podcast player; +https://sunapp.ai)"
+      ],
+      "urls": [
+        "https://sunapp.ai"
       ]
     },
     {
@@ -2350,6 +2561,16 @@
         "https://tt-rss.org/"
       ],
       "comments": "Found autodownloading hundreds of episodes from an entire feed in rapid succession"
+    },
+    {
+      "name": "TrackPodcasts",
+      "pattern": "TrackPodcasts/",
+      "examples": [
+        "Mozilla/5.0 (compatible; TrackPodcasts/1.0; +https://trackpodcasts.com)"
+      ],
+      "urls": [
+        "https://trackpodcasts.com"
+      ]
     },
     {
       "name": "TranscribeServer",
@@ -2423,6 +2644,16 @@
       "pattern": "^UniversalFeedParser/",
       "examples": [
         "UniversalFeedParser/3.3 +http://feedparser.org/"
+      ]
+    },
+    {
+      "name": "Uoink",
+      "pattern": "^Uoink/",
+      "examples": [
+        "Uoink/3.1 (+https://uoink.video)"
+      ],
+      "urls": [
+        "https://uoink.video"
       ]
     },
     {
