@@ -505,6 +505,10 @@
       "pattern": "^CEBrowser/"
     },
     {
+      "name": "Static Radio",
+      "pattern": "^StaticRadio/"
+    },
+    {
       "name": "České Podcasty",
       "pattern": "^cz\\.ceskeappky\\.podcasty"
     },

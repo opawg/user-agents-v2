@@ -416,6 +416,13 @@
       ]
     },
     {
+      "name": "Static Radio",
+      "examples": [
+        "https://staticradio.app/listen/",
+        "https://staticradio.app/"
+      ]
+    },
+    {
       "name": "Stitcher",
       "examples": [
         "https://app.stitcher.com/",

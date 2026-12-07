@@ -1630,6 +1630,12 @@
       ]
     },
     {
+      "name": "Static Radio Audio Analysis",
+      "examples": [
+        "StaticRadioBot/1.0 (+https://staticradio.app; audio analysis, not a listener)"
+      ]
+    },
+    {
       "name": "SputnikTranscribe",
       "examples": [
         "Mozilla/5.0 (compatible; SputnikTranscribe/1.0; +https://sputnikintelligence.com)"

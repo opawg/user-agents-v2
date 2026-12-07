@@ -1129,6 +1129,10 @@
       "pattern": "^spotify-rss-whisper-pipeline/"
     },
     {
+      "name": "Static Radio Audio Analysis",
+      "pattern": "^StaticRadioBot/"
+    },
+    {
       "name": "SputnikTranscribe",
       "pattern": "SputnikTranscribe/"
     },

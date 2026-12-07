@@ -317,6 +317,11 @@
       "category": "app"
     },
     {
+      "name": "Static Radio",
+      "pattern": "^https://staticradio\\.app/",
+      "category": "app"
+    },
+    {
       "name": "Stitcher",
       "pattern": "^https://(www|app|classic)\\.stitcher\\.com/",
       "category": "app"

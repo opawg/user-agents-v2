@@ -833,6 +833,14 @@
       ]
     },
     {
+      "name": "Static Radio",
+      "examples": [
+        "StaticRadio/1.0.23 (iOS; +https://staticradio.app)",
+        "StaticRadio/1.0.23 (Android; +https://staticradio.app)",
+        "StaticRadio/1.0.23 (macOS; +https://staticradio.app)"
+      ]
+    },
+    {
       "name": "České Podcasty",
       "examples": [
         "cz.ceskeappky.podcasty"
