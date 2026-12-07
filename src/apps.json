@@ -4933,7 +4933,8 @@
       "name": "Tripod",
       "pattern": "^Tripod/",
       "urls": [
-        "https://tripod.benricemccarthy.com/"
+        "https://tripod.benricemccarthy.com/",
+        "https://apps.apple.com/us/app/tripod-podcast-player/id6824844745"
       ],
       "examples": [
         "Tripod/2026.8 (iOS; +https://tripod.benricemccarthy.com/crawler)",
