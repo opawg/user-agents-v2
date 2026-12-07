@@ -1146,7 +1146,9 @@
       "pattern": "^StaticRadio/",
       "description": "Live radio for independent podcasts: a dial of hand-curated stations (iOS, iPadOS, macOS, Android, Wear OS)",
       "urls": [
-        "https://staticradio.app/"
+        "https://staticradio.app/",
+        "https://apps.apple.com/us/app/static-radio-podcast-discovery/id6779338117",
+        "https://play.google.com/store/apps/details?id=app.staticradio"
       ],
       "examples": [
         "StaticRadio/1.0.23 (iOS; +https://staticradio.app)",
