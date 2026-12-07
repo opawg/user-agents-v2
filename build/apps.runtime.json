@@ -2225,6 +2225,10 @@
       "pattern": "^Voiz FM/"
     },
     {
+      "name": "WaveCast",
+      "pattern": "^WaveCast/|^WaveCast%20Watch%20App/|^Mozilla/.* Wavecast/"
+    },
+    {
       "name": "Wavlake",
       "pattern": "^Wavlake/"
     },

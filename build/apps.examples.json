@@ -3607,6 +3607,15 @@
       ]
     },
     {
+      "name": "WaveCast",
+      "examples": [
+        "WaveCast/1.2 (iPhone; iOS 27.2.1; +https://wavecast.fm)",
+        "WaveCast/3 CFNetwork/3896.200.61 Darwin/27.2.0",
+        "WaveCast%20Watch%20App/26 CFNetwork/3896.200.61 Darwin/27.2.0",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Wavecast/1.0.0 Chrome/152.0.7977.130 Electron/44.5.1 Safari/537.36"
+      ]
+    },
+    {
       "name": "Wavlake",
       "examples": [
         "Wavlake/0.0.2 iPhone 11/35 https://wavlake.com",

@@ -200,6 +200,11 @@
       "category": "bot"
     },
     {
+      "name": "python-httpx2",
+      "pattern": "^python-httpx2/",
+      "category": "bot"
+    },
+    {
       "name": "react-native-track-player",
       "pattern": "^react-native-track-player/"
     },

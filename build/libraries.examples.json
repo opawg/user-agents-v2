@@ -255,6 +255,12 @@
       ]
     },
     {
+      "name": "python-httpx2",
+      "examples": [
+        "python-httpx2/2.16.0"
+      ]
+    },
+    {
       "name": "react-native-track-player",
       "examples": [
         "react-native-track-player/0.5.1 (Linux;Android 12) ExoPlayerLib/2.18.1"
