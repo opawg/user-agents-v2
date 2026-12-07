@@ -453,6 +453,17 @@
       "category": "bot"
     },
     {
+      "name": "python-httpx2",
+      "pattern": "^python-httpx2/",
+      "examples": [
+        "python-httpx2/2.16.0"
+      ],
+      "urls": [
+        "https://pypi.org/project/httpx2/"
+      ],
+      "category": "bot"
+    },
+    {
       "name": "react-native-track-player",
       "pattern": "^react-native-track-player/",
       "examples": [

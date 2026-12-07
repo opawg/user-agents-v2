@@ -5152,6 +5152,21 @@
       ]
     },
     {
+      "name": "WaveCast",
+      "pattern": "^WaveCast/|^WaveCast%20Watch%20App/|^Mozilla/.* Wavecast/",
+      "urls": [
+        "https://wavecast.fm/",
+        "https://apps.apple.com/us/app/wavecast-podcast-player/id6837460306",
+        "https://play.google.com/store/apps/details?id=com.beardfm.wavecast"
+      ],
+      "examples": [
+        "WaveCast/1.2 (iPhone; iOS 27.2.1; +https://wavecast.fm)",
+        "WaveCast/3 CFNetwork/3896.200.61 Darwin/27.2.0",
+        "WaveCast%20Watch%20App/26 CFNetwork/3896.200.61 Darwin/27.2.0",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Wavecast/1.0.0 Chrome/152.0.7977.130 Electron/44.5.1 Safari/537.36"
+      ]
+    },
+    {
       "name": "Wavlake",
       "pattern": "^Wavlake/",
       "urls": [
