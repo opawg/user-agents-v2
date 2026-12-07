@@ -2137,6 +2137,10 @@
       "pattern": "^TREBLE/"
     },
     {
+      "name": "Tripod",
+      "pattern": "^Tripod/"
+    },
+    {
       "name": "Tubidy Fm Offline Music Player",
       "pattern": "^Tubidy( |%20)FM/\\d"
     },
