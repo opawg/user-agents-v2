@@ -233,6 +233,10 @@
       "pattern": "^Trackable/"
     },
     {
+      "name": "ChilloFetcher",
+      "pattern": "^ChilloFetcher/"
+    },
+    {
       "name": "Christianity at Scale Bot",
       "pattern": "^ChristianityAtScaleBot/"
     },

@@ -521,6 +521,10 @@
       "pattern": "^Childress/"
     },
     {
+      "name": "Chillo",
+      "pattern": "^Chillo/\\d"
+    },
+    {
       "name": "chorus",
       "pattern": "^chorus/"
     },

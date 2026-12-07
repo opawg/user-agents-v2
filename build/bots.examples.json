@@ -336,6 +336,12 @@
       ]
     },
     {
+      "name": "ChilloFetcher",
+      "examples": [
+        "ChilloFetcher/1.0 (+https://chilloradio.com)"
+      ]
+    },
+    {
       "name": "Christianity at Scale Bot",
       "examples": [
         "ChristianityAtScaleBot/1.0 (+https://christianityatscale.com/bot; bot@christianityatscale.com)"

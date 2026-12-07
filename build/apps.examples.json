@@ -857,6 +857,12 @@
       ]
     },
     {
+      "name": "Chillo",
+      "examples": [
+        "Chillo/1.0 (+https://chilloradio.com)"
+      ]
+    },
+    {
       "name": "chorus",
       "examples": [
         "chorus/698 CFNetwork/811.5.4 Darwin/16.6.0"
