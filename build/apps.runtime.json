@@ -1601,6 +1601,10 @@
       "pattern": "^PeaCast/"
     },
     {
+      "name": "Pelevo",
+      "pattern": "^Pelevo/"
+    },
+    {
       "name": "phonostar Radio-App",
       "pattern": "^phonostar-Player/\\d"
     },

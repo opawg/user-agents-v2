@@ -2620,6 +2620,13 @@
       ]
     },
     {
+      "name": "Pelevo",
+      "examples": [
+        "Pelevo/1.0.0 (Linux; Android 14; SM-S911U)",
+        "Pelevo/1.0.0 (iPhone; iOS 17.5; iPhone15,2)"
+      ]
+    },
+    {
       "name": "phonostar Radio-App",
       "examples": [
         "phonostar-Player/4.08"
