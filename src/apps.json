@@ -4340,6 +4340,22 @@
       ]
     },
     {
+      "name": "reVolver Podcasts",
+      "description": "reVolver Podcasts, podcast network app for Android (Google Play, Samsung Galaxy Store) and iOS",
+      "pattern": "^reVolverPodcasts/",
+      "examples": [
+        "reVolverPodcasts/2.0.0 (Linux;Android 14; Galaxy Store)",
+        "reVolverPodcasts/1.0.2 (Linux;Android 15; Google Play)",
+        "reVolverPodcasts/1.0.1 (iOS 18.1; App Store)"
+      ],
+      "urls": [
+        "https://apps.apple.com/us/app/revolver-podcast-network/id6822755713",
+        "https://play.google.com/store/apps/details?id=digital.frankwise.frankwise_audio.revolver",
+        "https://galaxystore.samsung.com/detail/com.alexsamarkin.simplecastplayer"
+      ],
+      "svg": "revolver-podcasts.svg"
+    },
+    {
       "name": "Roka Stereo",
       "pattern": "^Roka Stereo/",
       "examples": [
