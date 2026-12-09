@@ -1889,6 +1889,10 @@
       "pattern": "(^Repod/.+iOS|^Repod/.+Android)"
     },
     {
+      "name": "reVolver Podcasts",
+      "pattern": "^reVolverPodcasts/"
+    },
+    {
       "name": "Roka Stereo",
       "pattern": "^Roka Stereo/"
     },

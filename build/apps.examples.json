@@ -3079,6 +3079,14 @@
       ]
     },
     {
+      "name": "reVolver Podcasts",
+      "examples": [
+        "reVolverPodcasts/2.0.0 (Linux;Android 14; Galaxy Store)",
+        "reVolverPodcasts/1.0.2 (Linux;Android 15; Google Play)",
+        "reVolverPodcasts/1.0.1 (iOS 18.1; App Store)"
+      ]
+    },
+    {
       "name": "Roka Stereo",
       "examples": [
         "Roka Stereo/2.0.0 (com.goodbarber.rokastereo; build:110; iOS 13.7.0) Alamofire/4.8.2"
