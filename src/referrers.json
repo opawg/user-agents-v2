@@ -382,6 +382,14 @@
       "category": "app"
     },
     {
+      "name": "Pod Monster",
+      "pattern": "^https://pod\\.monster/",
+      "examples": [
+        "https://pod.monster/"
+      ],
+      "category": "app"
+    },
+    {
       "name": "Podbay",
       "pattern": "^https?://(old\\.)?podbay\\.fm/",
       "examples": [
