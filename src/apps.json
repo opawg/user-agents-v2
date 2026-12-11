@@ -3616,6 +3616,20 @@
       ]
     },
     {
+      "name": "PhraseByPhrase",
+      "pattern": "^PhraseByPhrase/",
+      "description": "Language-learning podcast player for Android and iOS: plays episodes phrase by phrase with transcripts and translations",
+      "examples": [
+        "PhraseByPhrase/2.4.07 (Android 35; podcast player)",
+        "PhraseByPhrase/2.4.07 (iOS 26.1; podcast player)"
+      ],
+      "urls": [
+        "https://phrase-by-phrase.com",
+        "https://play.google.com/store/apps/details?id=com.echolex",
+        "https://apps.apple.com/app/id6756495672"
+      ]
+    },
+    {
       "name": "Pinepods",
       "pattern": "^Pinepods/",
       "examples": [
