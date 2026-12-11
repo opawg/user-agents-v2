@@ -1942,6 +1942,33 @@
       ]
     },
     {
+      "name": "PodMonsterFetcher",
+      "pattern": "^PodMonsterFetcher/|^pod-monster/",
+      "description": "Server-side feed, chapter and transcript fetcher of the Pod Monster podcast app",
+      "comments": "Reads public feeds, and the chapters and transcripts they name. It also reads the start of an episode file to find embedded chapters, and that read adds 'bot' to the comment. It never serves audio to listeners: plays and downloads come from the app, which sends 'PodMonster/<version>'. The version of this agent is the short hash of the deployed git commit.",
+      "examples": [
+        "PodMonsterFetcher/0bd9108 (+https://podmonster.app)",
+        "PodMonsterFetcher/0bd9108 (bot; +https://podmonster.app)",
+        "pod-monster/0.1.0 (+https://github.com/atdrago/pod-monster-native)"
+      ],
+      "urls": [
+        "https://podmonster.app"
+      ]
+    },
+    {
+      "name": "PodMonsterWebFetcher",
+      "pattern": "^PodMonsterWebFetcher/|^pod\\.monster \\(",
+      "description": "Server-side feed, chapter, transcript and artwork fetcher of the pod.monster web player",
+      "comments": "Reads public feeds, and the chapters, transcripts and artwork they name. It never fetches episode audio: plays come from the listener's browser, with the referrer https://pod.monster/. The version of this agent is the short hash of the deployed git commit.",
+      "examples": [
+        "PodMonsterWebFetcher/35a02d6 (+https://pod.monster)",
+        "pod.monster (+https://pod.monster)"
+      ],
+      "urls": [
+        "https://pod.monster"
+      ]
+    },
+    {
       "name": "Podnado",
       "pattern": "^Podnado/\\d+\\.\\d+",
       "description": "Podcast indexer",
