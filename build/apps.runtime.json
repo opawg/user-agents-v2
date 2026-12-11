@@ -1609,6 +1609,10 @@
       "pattern": "^phonostar-Player/\\d"
     },
     {
+      "name": "PhraseByPhrase",
+      "pattern": "^PhraseByPhrase/"
+    },
+    {
       "name": "Pinepods",
       "pattern": "^Pinepods/"
     },

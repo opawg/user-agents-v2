@@ -2633,6 +2633,13 @@
       ]
     },
     {
+      "name": "PhraseByPhrase",
+      "examples": [
+        "PhraseByPhrase/2.4.07 (Android 35; podcast player)",
+        "PhraseByPhrase/2.4.07 (iOS 26.1; podcast player)"
+      ]
+    },
+    {
       "name": "Pinepods",
       "examples": [
         "Pinepods/0.8.1 b20252203 (phone;android BP2A.250605.031.A3.S931U1UES7BYLR) https://github.com/madeofpendletonwool/pinepods"
