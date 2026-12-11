@@ -387,6 +387,9 @@
       "examples": [
         "https://pod.monster/"
       ],
+      "urls": [
+        "https://pod.monster"
+      ],
       "category": "app"
     },
     {
