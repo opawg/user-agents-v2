@@ -1453,6 +1453,14 @@
       ]
     },
     {
+      "name": "Overcast (Watch)",
+      "pattern": "^Overcast.*Apple Watch",
+      "comments": "Overcast's Apple Watch app. Marked as a bot, like Apple Podcasts (Watch), since these downloads are usually duplicated with the phone: in a week of one host's sampled CDN logs, 38 of the 65 IP addresses using the watch app also fetched the same episode file with the Overcast iPhone app.",
+      "examples": [
+        "Overcast (+http://overcast.fm/; Apple Watch podcast app)"
+      ]
+    },
+    {
       "name": "Overcast feed parser",
       "pattern": "^Overcast/1\\.0 Podcast Sync",
       "comments": "Marco Arment says: when a new episode is detected, the servers fetch a copy of it to seed these values with an initial set of data to make the privacy screen more accurate.",
