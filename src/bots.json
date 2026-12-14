@@ -897,6 +897,17 @@
       ]
     },
     {
+      "name": "Google Agent",
+      "pattern": "^Google-Agent$",
+      "examples": [
+        "Google-Agent"
+      ],
+      "urls": [
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent"
+      ],
+      "comments": "Google-Agent is the name used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request."
+    },
+    {
       "name": "Google Gemini",
       "pattern": "^GoogleAgent-URLContext",
       "examples": [
