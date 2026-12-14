@@ -959,6 +959,12 @@
       ]
     },
     {
+      "name": "Overcast (Watch)",
+      "examples": [
+        "Overcast (+http://overcast.fm/; Apple Watch podcast app)"
+      ]
+    },
+    {
       "name": "Overcast feed parser",
       "examples": [
         "Overcast/1.0 Podcast Sync",
