@@ -413,6 +413,10 @@
       "pattern": "AdsBot-Google|Google-AdWords-Express"
     },
     {
+      "name": "Google Agent",
+      "pattern": "^Google-Agent$"
+    },
+    {
       "name": "Google Gemini",
       "pattern": "^GoogleAgent-URLContext"
     },

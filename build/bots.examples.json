@@ -590,6 +590,12 @@
       ]
     },
     {
+      "name": "Google Agent",
+      "examples": [
+        "Google-Agent"
+      ]
+    },
+    {
       "name": "Google Gemini",
       "examples": [
         "GoogleAgent-URLContext"
