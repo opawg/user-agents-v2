@@ -2860,6 +2860,14 @@
       ]
     },
     {
+      "name": "PodMeister",
+      "examples": [
+        "PodMeister/1.6.3 (+https://podmeister.app)",
+        "PodMeister/412 CFNetwork/3860.200.71 Darwin/25.1.0",
+        "PodMeisterClip/1.0"
+      ]
+    },
+    {
       "name": "PodMN",
       "examples": [
         "PodMN/Android 1.2.6 (Android 7.1.1; SM-J510FN Build/NMF26X)",

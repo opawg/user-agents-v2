@@ -1761,6 +1761,10 @@
       "pattern": "^Podme android app/|^PodMe/"
     },
     {
+      "name": "PodMeister",
+      "pattern": "^PodMeister(Clip)?/"
+    },
+    {
       "name": "PodMN",
       "pattern": "^PodMN/"
     },
