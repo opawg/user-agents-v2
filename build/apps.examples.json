@@ -451,8 +451,10 @@
       ]
     },
     {
-      "name": "Aurio",
+      "name": "stacapod",
       "examples": [
+        "stacapod/4.0.1 (iPhone)",
+        "stacapod/4.0.1 (Android)",
         "Aurio/3.5.0 (Android)",
         "Aurio/94 CFNetwork/3860.700.2 Darwin/25.6.0"
       ]

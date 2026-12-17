@@ -253,8 +253,8 @@
       "pattern": "^Aural/"
     },
     {
-      "name": "Aurio",
-      "pattern": "^Aurio/\\d"
+      "name": "stacapod",
+      "pattern": "^(stacapod|Aurio)/\\d"
     },
     {
       "name": "Aurora",
