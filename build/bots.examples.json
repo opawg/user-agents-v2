@@ -981,7 +981,8 @@
     {
       "name": "Overcast Transcriber",
       "examples": [
-        "Overcast%20Transcriber/1 CFNetwork/3855.100.1 Darwin/25.0.0"
+        "Overcast%20Transcriber/1 CFNetwork/3855.100.1 Darwin/25.0.0",
+        "Overcast Transcription Service (+http://overcast.fm/; iOS podcast app)"
       ]
     },
     {

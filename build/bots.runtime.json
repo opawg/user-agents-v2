@@ -674,7 +674,7 @@
     },
     {
       "name": "Overcast Transcriber",
-      "pattern": "^Overcast%20Transcriber/"
+      "pattern": "^Overcast%20Transcriber/|^Overcast Transcription Service"
     },
     {
       "name": "Owler Open Web Crawler",
