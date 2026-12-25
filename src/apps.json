@@ -3441,7 +3441,8 @@
       "pattern": "^Pique/",
       "description": "Android podcast player",
       "urls": [
-        "https://pique.fm"
+        "https://pique.fm",
+        "https://play.google.com/store/apps/details?id=fm.pique.app"
       ],
       "examples": [
         "Pique/1.9.4 (Android; 17)",
