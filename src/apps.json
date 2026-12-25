@@ -3641,6 +3641,19 @@
       ]
     },
     {
+      "name": "Pique",
+      "pattern": "^Pique/",
+      "description": "Android podcast player",
+      "urls": [
+        "https://pique.fm",
+        "https://play.google.com/store/apps/details?id=fm.pique.app"
+      ],
+      "examples": [
+        "Pique/1.9.4 (Android; 17)",
+        "Pique/1.9.4 (Android; 13)"
+      ]
+    },
+    {
       "name": "Playapod",
       "pattern": "^Playapod",
       "description": "Best Cross-Platform Podcast and News App",
