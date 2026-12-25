@@ -1617,6 +1617,10 @@
       "pattern": "^Pinepods/"
     },
     {
+      "name": "Pique",
+      "pattern": "^Pique/"
+    },
+    {
       "name": "Playapod",
       "pattern": "^Playapod"
     },

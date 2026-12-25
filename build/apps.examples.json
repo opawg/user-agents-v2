@@ -2647,6 +2647,13 @@
       ]
     },
     {
+      "name": "Pique",
+      "examples": [
+        "Pique/1.9.4 (Android; 17)",
+        "Pique/1.9.4 (Android; 13)"
+      ]
+    },
+    {
       "name": "Playapod",
       "examples": [
         "Playapod/2.4.11"
