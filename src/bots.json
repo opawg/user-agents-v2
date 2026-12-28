@@ -334,6 +334,18 @@
       ]
     },
     {
+      "name": "Bard feed fetcher",
+      "pattern": "^Bard/1\\.0 \\(\\+https://playbard\\.fm\\)$|^Bard Podcast App/",
+      "description": "Bard's servers fetching public RSS feeds to keep its index of audio drama and actual play shows current",
+      "examples": [
+        "Bard/1.0 (+https://playbard.fm)",
+        "Bard Podcast App/1.0"
+      ],
+      "urls": [
+        "https://playbard.fm"
+      ]
+    },
+    {
       "name": "bbot",
       "pattern": "^bbot/",
       "examples": [

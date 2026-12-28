@@ -715,6 +715,18 @@
       ]
     },
     {
+      "name": "Bard",
+      "pattern": "^Bard/\\d",
+      "description": "A podcast app for audio drama and actual play",
+      "examples": [
+        "Bard/1.12.0 (iOS)",
+        "Bard/1.12.0 (Android)"
+      ],
+      "urls": [
+        "https://playbard.fm"
+      ]
+    },
+    {
       "name": "BashPodder",
       "pattern": "^BashPodder",
       "urls": [
