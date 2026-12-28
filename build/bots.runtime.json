@@ -149,6 +149,10 @@
       "pattern": "\\(ce\\.baidu\\.com"
     },
     {
+      "name": "Bard feed fetcher",
+      "pattern": "^Bard/1\\.0 \\(\\+https://playbard\\.fm\\)$|^Bard Podcast App/"
+    },
+    {
       "name": "bbot",
       "pattern": "^bbot/"
     },

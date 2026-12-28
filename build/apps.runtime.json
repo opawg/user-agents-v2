@@ -301,6 +301,10 @@
       "pattern": "^Barabbas Road Church/"
     },
     {
+      "name": "Bard",
+      "pattern": "^Bard/\\d"
+    },
+    {
       "name": "BashPodder",
       "pattern": "^BashPodder"
     },

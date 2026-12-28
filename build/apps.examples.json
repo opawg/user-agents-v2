@@ -527,6 +527,13 @@
       ]
     },
     {
+      "name": "Bard",
+      "examples": [
+        "Bard/1.12.0 (iOS)",
+        "Bard/1.12.0 (Android)"
+      ]
+    },
+    {
       "name": "BBC iPlayer",
       "examples": [
         "BBCiPlayer/4.75.0.1 (iPad2,5; iPhone OS 9.3.5) BBCSMP/36.2.0 BBCHTTPClient/8.0.2"
