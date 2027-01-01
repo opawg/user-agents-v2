@@ -1718,6 +1718,12 @@
       ]
     },
     {
+      "name": "TPod feed fetcher",
+      "examples": [
+        "TPod/S-3.0"
+      ]
+    },
+    {
       "name": "TrackPodcasts",
       "examples": [
         "Mozilla/5.0 (compatible; TrackPodcasts/1.0; +https://trackpodcasts.com)"

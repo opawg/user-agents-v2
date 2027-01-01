@@ -2113,6 +2113,10 @@
       "pattern": "^telmate-audio-player"
     },
     {
+      "name": "TPod",
+      "pattern": "^[Tt][Pp]od/\\d"
+    },
+    {
       "name": "TPR: Texas Public Radio",
       "pattern": "TPRPublicRadioApp"
     },

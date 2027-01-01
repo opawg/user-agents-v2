@@ -431,6 +431,12 @@
       ]
     },
     {
+      "name": "TPod",
+      "examples": [
+        "https://tpod.app/"
+      ]
+    },
+    {
       "name": "Transistor Web Player",
       "examples": [
         "https://asdf.transistor.fm/",

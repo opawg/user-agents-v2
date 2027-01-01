@@ -3426,6 +3426,13 @@
       ]
     },
     {
+      "name": "TPod",
+      "examples": [
+        "tpod/3.0",
+        "TPod/4.4.0 (Android; +https://tpod.app)"
+      ]
+    },
+    {
       "name": "TPR: Texas Public Radio",
       "examples": [
         "TPRPublicRadioApp/6.3.13 (SM-A326U; Android 13)"
