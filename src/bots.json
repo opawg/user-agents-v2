@@ -2596,6 +2596,17 @@
       "comments": "Found autodownloading hundreds of episodes from an entire feed in rapid succession"
     },
     {
+      "name": "TPod feed fetcher",
+      "pattern": "^TPod/S-\\d",
+      "description": "TPod's servers fetching public RSS feeds for the app and the web player",
+      "examples": [
+        "TPod/S-3.0"
+      ],
+      "urls": [
+        "https://tpod.app"
+      ]
+    },
+    {
       "name": "TrackPodcasts",
       "pattern": "TrackPodcasts/",
       "examples": [

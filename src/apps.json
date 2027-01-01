@@ -4893,6 +4893,19 @@
       ]
     },
     {
+      "name": "TPod",
+      "pattern": "^[Tt][Pp]od/\\d",
+      "description": "A Persian podcast app for Android, with a web player",
+      "examples": [
+        "tpod/3.0",
+        "TPod/4.4.0 (Android; +https://tpod.app)"
+      ],
+      "urls": [
+        "https://tpod.app",
+        "https://play.google.com/store/apps/details?id=ir.pigi.tehranpodcat2"
+      ]
+    },
+    {
       "name": "TPR: Texas Public Radio",
       "pattern": "TPRPublicRadioApp",
       "examples": [
