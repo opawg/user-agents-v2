@@ -582,6 +582,14 @@
       "category": "app"
     },
     {
+      "name": "TPod",
+      "pattern": "^https://(www\\.)?tpod\\.app/",
+      "examples": [
+        "https://tpod.app/"
+      ],
+      "category": "app"
+    },
+    {
       "name": "Transistor Web Player",
       "pattern": "://([^./]+\\.)?transistor\\.fm/",
       "examples": [
