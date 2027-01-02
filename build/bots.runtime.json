@@ -457,6 +457,10 @@
       "pattern": "^Headliner/.*[+ ]https://headliner\\.app$"
     },
     {
+      "name": "hearthis.at",
+      "pattern": "^Mozilla/5\\.0 \\(compatible; hearthis\\.at[;)]"
+    },
+    {
       "name": "HTTrack website copier",
       "pattern": " HTTrack "
     },

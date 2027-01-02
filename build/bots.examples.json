@@ -659,6 +659,12 @@
       ]
     },
     {
+      "name": "hearthis.at",
+      "examples": [
+        "Mozilla/5.0 (compatible; hearthis.at)"
+      ]
+    },
+    {
       "name": "HTTrack website copier",
       "examples": [
         "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)"
