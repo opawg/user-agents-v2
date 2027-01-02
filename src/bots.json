@@ -1004,6 +1004,18 @@
       ]
     },
     {
+      "name": "hearthis.at",
+      "pattern": "^Mozilla/5\\.0 \\(compatible; hearthis\\.at[;)]",
+      "description": "Server-side podcast import of hearthis.at, a hosting platform for music, DJ mixes and podcasts",
+      "comments": "When a member imports a podcast feed into their hearthis.at account, the server downloads the audio file of each imported episode. Not a listen.",
+      "examples": [
+        "Mozilla/5.0 (compatible; hearthis.at)"
+      ],
+      "urls": [
+        "https://hearthis.at/"
+      ]
+    },
+    {
       "name": "HTTrack website copier",
       "pattern": " HTTrack ",
       "examples": [
