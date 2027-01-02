@@ -2404,6 +2404,18 @@
       ]
     },
     {
+      "name": "HEAROOZ",
+      "pattern": "^HEAROOZ-App/",
+      "description": "HEAROOZ family audio and kids podcast app for iOS and Android",
+      "examples": [
+        "HEAROOZ-App/2.0.3 (iOS; +https://hearooz.de/app)",
+        "HEAROOZ-App/2.0.3 (Android; +https://hearooz.de/app)"
+      ],
+      "urls": [
+        "https://hearooz.de/app"
+      ]
+    },
+    {
       "name": "Herd",
       "description": "Skip the annoying ad breaks - Herd removes both external and host read advertisements while you listen.",
       "pattern": "^Herd/",
